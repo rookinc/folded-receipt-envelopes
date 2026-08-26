@@ -1,0 +1,40 @@
+== FRE-004 X12 BINARY RECEIPT RESOLUTION OBSTRUCTION ==
+canonical_input: Quantum Relativity Paper 10
+depends_on: FRE-001 FRE-002 FRE-003
+max_multiplicity_tested: 64
+multiplicity_count: 65
+envelope_count: 12
+representative_action_test_count: 1560
+parity_law_failure_count: 0
+base_escape_failure_count: 0
+representative_independence_failure_count: 0
+distinct_action_signature_count: 2
+equivalence_class_count: 2
+collision_pair_count: 1024
+opposite_parity_collision_count: 0
+same_parity_collision_failure_count: 0
+map_is_injective_on_window: false
+zero_two_collision: true
+one_three_collision: true
+zero_one_distinguished: true
+binary_information_deficit_on_window: 63
+-- GENERAL LAW --
+D^(2k) = 1 for all k >= 0
+D^(2k+1) = D for all k >= 0
+factorization: N -> N/2N ~= C2 -> Aut(E_x)
+CHECK: finite_window_contains_0_through_64: true
+CHECK: all_12_envelopes_tested: true
+CHECK: all_repeated_actions_match_parity_law: true
+CHECK: repeated_actions_never_escape_base_envelope: true
+CHECK: multiplicity_action_is_representative_independent: true
+CHECK: exactly_two_action_signatures_are_visible: true
+CHECK: visible_equivalence_classes_match_parity: true
+CHECK: all_action_collisions_are_same_parity: true
+CHECK: multiplicity_map_is_not_injective: true
+CHECK: zero_and_two_are_indistinguishable: true
+CHECK: one_and_three_are_indistinguishable: true
+CHECK: zero_and_one_remain_distinguishable: true
+CHECK: binary_envelope_has_resolution_deficit: true
+audit_pass: true
+verdict: x12_binary_envelope_retains_parity_not_receipt_multiplicity
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_004_x12_binary_receipt_resolution_obstruction.v1.json
