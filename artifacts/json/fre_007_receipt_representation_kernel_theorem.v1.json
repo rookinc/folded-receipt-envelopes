@@ -1,0 +1,150 @@
+{
+  "artifact_id": "fre_007_receipt_representation_kernel_theorem",
+  "audit_pass": true,
+  "boundary": [
+    "This is a general Paper 13 theorem audit.",
+    "No new theorem is imported from Paper 10.",
+    "Finite examples witness the theorem structure but do not replace the algebraic proof.",
+    "Receipt resolution need not be binary.",
+    "The receipt representation need not be faithful.",
+    "The history group need not be abelian.",
+    "No claim is made that the current Quantum Relativity examples realize C3 or S3 receipt envelopes.",
+    "No identification with Thalean time is made.",
+    "No physical interpretation is made."
+  ],
+  "checks": {
+    "C4_example_has_kernel_order_2": true,
+    "C4_receipt_resolution_has_order_2": true,
+    "C6_example_has_kernel_order_2": true,
+    "C6_receipt_resolution_has_order_3": true,
+    "all_representation_examples_pass": true,
+    "faithful_examples_are_present": true,
+    "four_distinct_representation_examples_tested": true,
+    "nonabelian_example_is_present": true,
+    "nonbinary_example_is_present": true,
+    "nonfaithful_examples_are_present": true,
+    "receipt_resolution_is_not_intrinsically_binary": true
+  },
+  "counts": {
+    "example_count": 4,
+    "example_failure_count": 0,
+    "faithful_example_count": 2,
+    "nonbinary_example_count": 2,
+    "nonfaithful_example_count": 2
+  },
+  "depends_on_paper13": [
+    "fre_006_minimal_receipt_envelope_axioms"
+  ],
+  "example_results": [
+    {
+      "audit_pass": true,
+      "coset_count": 2,
+      "coset_receipt_failure_count": 0,
+      "envelope_size": 2,
+      "equivalence_pair_count": 2,
+      "failures": {
+        "equivalence_coset": 0,
+        "homomorphism": 0,
+        "identity": 0,
+        "kernel_closure": 0,
+        "kernel_inverse": 0,
+        "quotient_image_cardinality": 0
+      },
+      "history_group_order": 2,
+      "image_size": 2,
+      "kernel": [
+        "0"
+      ],
+      "kernel_coset_pair_count": 2,
+      "kernel_size": 1,
+      "name": "C2_faithful_binary",
+      "quotient_size": 2
+    },
+    {
+      "audit_pass": true,
+      "coset_count": 2,
+      "coset_receipt_failure_count": 0,
+      "envelope_size": 2,
+      "equivalence_pair_count": 8,
+      "failures": {
+        "equivalence_coset": 0,
+        "homomorphism": 0,
+        "identity": 0,
+        "kernel_closure": 0,
+        "kernel_inverse": 0,
+        "quotient_image_cardinality": 0
+      },
+      "history_group_order": 4,
+      "image_size": 2,
+      "kernel": [
+        "0",
+        "2"
+      ],
+      "kernel_coset_pair_count": 8,
+      "kernel_size": 2,
+      "name": "C4_parity_nonfaithful",
+      "quotient_size": 2
+    },
+    {
+      "audit_pass": true,
+      "coset_count": 3,
+      "coset_receipt_failure_count": 0,
+      "envelope_size": 3,
+      "equivalence_pair_count": 12,
+      "failures": {
+        "equivalence_coset": 0,
+        "homomorphism": 0,
+        "identity": 0,
+        "kernel_closure": 0,
+        "kernel_inverse": 0,
+        "quotient_image_cardinality": 0
+      },
+      "history_group_order": 6,
+      "image_size": 3,
+      "kernel": [
+        "0",
+        "3"
+      ],
+      "kernel_coset_pair_count": 12,
+      "kernel_size": 2,
+      "name": "C6_mod3_nonbinary",
+      "quotient_size": 3
+    },
+    {
+      "audit_pass": true,
+      "coset_count": 6,
+      "coset_receipt_failure_count": 0,
+      "envelope_size": 3,
+      "equivalence_pair_count": 6,
+      "failures": {
+        "equivalence_coset": 0,
+        "homomorphism": 0,
+        "identity": 0,
+        "kernel_closure": 0,
+        "kernel_inverse": 0,
+        "quotient_image_cardinality": 0
+      },
+      "history_group_order": 6,
+      "image_size": 6,
+      "kernel": [
+        "(0, 1, 2)"
+      ],
+      "kernel_coset_pair_count": 6,
+      "kernel_size": 1,
+      "name": "S3_faithful_nonabelian",
+      "quotient_size": 6
+    }
+  ],
+  "keeper": "An envelope does not remember a history. It remembers its history class modulo the receipt kernel.",
+  "new_paper10_imports": [],
+  "status": "paper13_theorem_candidate",
+  "theorem_statements": {
+    "kernel_coset_characterization": "gamma ~_x gamma' iff gamma'^(-1) gamma lies in K_x.",
+    "receipt_equivalence": "gamma ~_x gamma' iff R_x(gamma)=R_x(gamma').",
+    "receipt_kernel": "K_x=ker(R_x) is the subgroup of admitted loops whose transport is invisible at envelope resolution.",
+    "receipt_representation": "For a reversible folded receipt system and base x, R_x(gamma)=T_gamma defines a group homomorphism R_x:P(x,x)->Aut(E_x).",
+    "receipt_resolution": "P(x,x)/K_x is canonically isomorphic to im(R_x)."
+  },
+  "verdict": "receipt_representation_kernel_and_resolution_theorem_candidate_passed",
+  "version": 1
+}

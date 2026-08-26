@@ -1,0 +1,54 @@
+== FRE-007 RECEIPT REPRESENTATION AND KERNEL THEOREM ==
+-- C2_faithful_binary --
+history_group_order: 2
+envelope_size: 2
+kernel_size: 1
+image_size: 2
+quotient_size: 2
+coset_receipt_failure_count: 0
+audit_pass: true
+-- C4_parity_nonfaithful --
+history_group_order: 4
+envelope_size: 2
+kernel_size: 2
+image_size: 2
+quotient_size: 2
+coset_receipt_failure_count: 0
+audit_pass: true
+-- C6_mod3_nonbinary --
+history_group_order: 6
+envelope_size: 3
+kernel_size: 2
+image_size: 3
+quotient_size: 3
+coset_receipt_failure_count: 0
+audit_pass: true
+-- S3_faithful_nonabelian --
+history_group_order: 6
+envelope_size: 3
+kernel_size: 1
+image_size: 6
+quotient_size: 6
+coset_receipt_failure_count: 0
+audit_pass: true
+-- CROSS-EXAMPLE COUNTS --
+example_count: 4
+example_failure_count: 0
+faithful_example_count: 2
+nonfaithful_example_count: 2
+nonbinary_example_count: 2
+CHECK: four_distinct_representation_examples_tested: true
+CHECK: all_representation_examples_pass: true
+CHECK: faithful_examples_are_present: true
+CHECK: nonfaithful_examples_are_present: true
+CHECK: nonbinary_example_is_present: true
+CHECK: nonabelian_example_is_present: true
+CHECK: C4_example_has_kernel_order_2: true
+CHECK: C4_receipt_resolution_has_order_2: true
+CHECK: C6_example_has_kernel_order_2: true
+CHECK: C6_receipt_resolution_has_order_3: true
+CHECK: receipt_resolution_is_not_intrinsically_binary: true
+audit_pass: true
+verdict: receipt_representation_kernel_and_resolution_theorem_candidate_passed
+keeper: An envelope does not remember a history. It remembers its history class modulo the receipt kernel.
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_007_receipt_representation_kernel_theorem.v1.json
