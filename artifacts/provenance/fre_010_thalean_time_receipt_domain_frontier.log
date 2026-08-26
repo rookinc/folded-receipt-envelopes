@@ -1,0 +1,34 @@
+== FRE-010 THALEAN TIME / RECEIPT DOMAIN FRONTIER ==
+tau_T_domain: closed registered histories in the certified H_reg domain
+tau_T_codomain: Z
+H1_rank: 3
+primitive_cycle_species: ['r0', 'r1', 'r2']
+frontier_status: no_canonical_comparison_domain_established
+common_domain_established: false
+partial_comparison_domain_established: false
+no_canonical_comparison_domain_established: true
+-- REQUIRED CROSSWALK --
+CROSSWALK: common_history_domain_declared: false
+CROSSWALK: x12_receipt_loops_embedded_in_Hreg: false
+CROSSWALK: g1800_receipt_loops_embedded_in_Hreg: false
+CROSSWALK: receipt_representation_defined_on_Hreg: false
+CROSSWALK: canonical_map_from_Hreg_to_x12_receipt_domain: false
+CROSSWALK: canonical_map_from_Hreg_to_g1800_receipt_domain: false
+-- NOT LICENSED --
+BLOCKED: identify_binary_receipt_with_tau_T_mod_2: true
+BLOCKED: assert_R_factors_through_tau_T: true
+BLOCKED: assert_tau_T_factors_through_R: true
+BLOCKED: compare_kernel_tau_T_with_kernel_R: true
+BLOCKED: identify_D_with_temporal_parity: true
+BLOCKED: identify_Delta_with_temporal_parity: true
+BLOCKED: identify_receipt_multiplicity_with_thalean_ticks: true
+CHECK: thalean_time_has_declared_Hreg_domain: true
+CHECK: thalean_time_is_integer_winding: true
+CHECK: paper10_separates_receipt_objects: true
+CHECK: paper10_rejects_universal_state_hierarchy: true
+CHECK: no_common_domain_crosswalk_is_currently_declared: true
+CHECK: factorization_tests_are_not_yet_licensed: true
+audit_pass: true
+verdict: thalean_time_receipt_factorization_not_currently_licensed
+keeper: Before asking whether a receipt measures time, ask whether receipt and time are functions on the same histories.
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_010_thalean_time_receipt_domain_frontier.v1.json

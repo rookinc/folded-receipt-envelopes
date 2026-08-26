@@ -1,0 +1,69 @@
+{
+  "artifact_id": "fre_010_thalean_time_receipt_domain_frontier",
+  "audit_pass": true,
+  "boundary_statement": "Paper 10 defines Thalean time on closed registered histories in the certified H_reg domain, while its finite deck, cocycle, integer, and registered-frame receipts live on distinct finite objects that are not identified as one universal hierarchy. Paper 10 does not currently provide a canonical crosswalk placing the X12 or G1800/G900 receipt representations on the same loop domain as tau_T. Therefore no factorization, kernel comparison, parity identification, or temporal interpretation of those receipt actions is presently licensed.",
+  "canonical_input": "Quantum Relativity Paper 10",
+  "checks": {
+    "factorization_tests_are_not_yet_licensed": true,
+    "no_common_domain_crosswalk_is_currently_declared": true,
+    "paper10_rejects_universal_state_hierarchy": true,
+    "paper10_separates_receipt_objects": true,
+    "thalean_time_has_declared_Hreg_domain": true,
+    "thalean_time_is_integer_winding": true
+  },
+  "depends_on_paper13": [
+    "fre_006_minimal_receipt_envelope_axioms",
+    "fre_007_receipt_representation_kernel_theorem",
+    "fre_008_state_vs_history_folding",
+    "fre_009_receipt_type_transport_theorem"
+  ],
+  "frontier_status": "no_canonical_comparison_domain_established",
+  "keeper": "Before asking whether a receipt measures time, ask whether receipt and time are functions on the same histories.",
+  "licensed_now": {
+    "state_general_registered_history_and_thalean_time_are_related": true,
+    "state_receipt_envelopes_and_tau_T_are_structurally_comparable": true,
+    "state_tau_T_is_downstream_of_registered_history": true,
+    "state_visible_closure_can_coexist_with_nonzero_tau_T": true
+  },
+  "next_licensed_question": "Determine whether a canonical map from a specific receipt-bearing loop domain into H_reg can be derived from Paper 10 without identifying distinct receipt objects by fiat.",
+  "not_licensed_now": {
+    "assert_R_factors_through_tau_T": true,
+    "assert_tau_T_factors_through_R": true,
+    "compare_kernel_tau_T_with_kernel_R": true,
+    "identify_D_with_temporal_parity": true,
+    "identify_Delta_with_temporal_parity": true,
+    "identify_binary_receipt_with_tau_T_mod_2": true,
+    "identify_receipt_multiplicity_with_thalean_ticks": true
+  },
+  "paper10_facts": {
+    "different_receipt_data_live_on_different_finite_objects": true,
+    "different_receipt_data_not_identified_with_one_another": true,
+    "g1800_frame_receipt_exists": true,
+    "hreg_h1_rank": 3,
+    "no_single_canonical_forgetful_map_covers_all_constructions": true,
+    "not_one_universal_state_hierarchy": true,
+    "primitive_cycle_species": [
+      "r0",
+      "r1",
+      "r2"
+    ],
+    "registered_history_is_common_structural_language": true,
+    "registered_history_is_not_one_universal_receipt_domain": true,
+    "thalean_time_codomain": "Z",
+    "thalean_time_definition": "tau_T = wind_r1",
+    "thalean_time_domain": "closed registered histories in the certified H_reg domain",
+    "thalean_time_domain_declared": true,
+    "x12_deck_receipt_exists": true
+  },
+  "required_crosswalk": {
+    "canonical_map_from_Hreg_to_g1800_receipt_domain": false,
+    "canonical_map_from_Hreg_to_x12_receipt_domain": false,
+    "common_history_domain_declared": false,
+    "g1800_receipt_loops_embedded_in_Hreg": false,
+    "receipt_representation_defined_on_Hreg": false,
+    "x12_receipt_loops_embedded_in_Hreg": false
+  },
+  "status": "paper13_boundary_result",
+  "verdict": "thalean_time_receipt_factorization_not_currently_licensed",
+  "version": 1
+}
