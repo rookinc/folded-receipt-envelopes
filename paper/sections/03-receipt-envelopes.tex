@@ -1,2 +1,181 @@
 \section{Fibres and Receipt Envelopes}
+\label{sec:receipt-envelopes}
 
+We now isolate the general structure suggested by the canonical
+examples.
+
+\subsection{Finite projection and fibre}
+
+Let
+\[
+p:\widetilde X\longrightarrow X
+\]
+be a map between finite state sets. We restrict the visible state space
+to the effective image of \(p\), so that every visible state considered
+below has nonempty fibre.
+
+For \(x\in X\), define
+\[
+\mathcal E_x:=p^{-1}(x).
+\]
+
+At this stage \(\mathcal E_x\) is only a fibre. Its elements are the
+complete states that become indistinguishable after application of
+\(p\).
+
+This set-theoretic fact alone does not yet define a receipt.
+
+\subsection{Admitted paths and fibre transport}
+
+Let \(\mathcal P\) denote a category of admitted paths on the visible
+state system. For an admitted path
+\[
+\gamma:x\longrightarrow y,
+\]
+suppose the registered construction supplies a map
+\[
+T_\gamma:\mathcal E_x\longrightarrow\mathcal E_y.
+\]
+
+We require the transport laws
+\[
+T_{1_x}=1_{\mathcal E_x}
+\]
+and
+\[
+T_{\gamma_2\circ\gamma_1}
+=
+T_{\gamma_2}\circ T_{\gamma_1}
+\]
+whenever the paths are composable.
+
+These laws are the minimal compositional content needed below. They
+express that registered transport respects both stationary histories
+and ordered path composition.
+
+\begin{definition}[Finite folded receipt system]
+A finite folded receipt system is a tuple
+\[
+\mathfrak E=(\widetilde X,X,p,\mathcal P,T)
+\]
+consisting of finite complete and visible state sets, a projection
+\(p:\widetilde X\to X\) with finite nonempty fibres over the effective
+visible image, an admitted path category \(\mathcal P\), and
+identity-preserving compositional fibre transport \(T\).
+\end{definition}
+
+\subsection{Envelope versus receipt}
+
+The terminology is deliberately separated.
+
+The fibre
+\[
+\mathcal E_x=p^{-1}(x)
+\]
+is the \emph{receipt envelope} over \(x\). It contains the complete
+states identified by the projection.
+
+The envelope is not itself a receipt. It is the finite carrier on which
+registered transport can act.
+
+For a visibly closed path
+\[
+\gamma:x\longrightarrow x,
+\]
+the transport becomes an endomorphism
+\[
+T_\gamma:\mathcal E_x\longrightarrow\mathcal E_x.
+\]
+
+\begin{definition}[Folded receipt]
+The folded receipt of a visibly closed admitted path \(\gamma\) at
+\(x\) is
+\[
+R_x(\gamma):=T_\gamma
+\in\operatorname{End}(\mathcal E_x).
+\]
+It is nontrivial when
+\[
+R_x(\gamma)\neq1_{\mathcal E_x}.
+\]
+\end{definition}
+
+Thus a folded receipt is not hidden information outside the finite
+system. It is the internal action induced on a projection fibre by an
+admitted path whose visible endpoint has returned.
+
+\subsection{Folded return}
+
+\begin{definition}[Folded return]
+A visibly closed admitted path
+\[
+\gamma:x\longrightarrow x
+\]
+is a folded return when
+\[
+R_x(\gamma)\neq1_{\mathcal E_x}.
+\]
+\end{definition}
+
+A folded return therefore satisfies visible closure while retaining a
+nontrivial consequence at the level of the envelope.
+
+\subsection{Reversible and regular systems}
+
+The minimal definition does not require transport to be invertible.
+When every \(T_\gamma\) is bijective, we call the system
+\emph{reversible}. Then
+\[
+R_x(\gamma)\in\operatorname{Aut}(\mathcal E_x).
+\]
+
+A stronger subclass occurs when a receipt group acts freely and
+transitively on each relevant fibre. Such an envelope is a torsor for
+that group, and we call the system \emph{regular}.
+
+Finally, a regular system with receipt group \(C_2\) and two-element
+torsor fibres is called \emph{binary regular}.
+
+The hierarchy is therefore
+\[
+\text{finite folded receipt}
+\supset
+\text{reversible}
+\supset
+\text{regular}
+\supset
+\text{binary regular}.
+\]
+
+The two canonical realizations studied below are binary regular
+examples. The general definition, however, does not require
+two-element fibres, an involution, parity, or any preferred receipt
+group.
+
+\subsection{Minimality of the definition}
+
+The distinction between the general definition and its stronger
+subclasses is essential.
+
+A two-element fibre is not required. An order-two receipt is not
+required. A torsor is not required. Even invertibility is not required
+at the minimal level. These properties belong to progressively
+stronger subclasses.
+
+What cannot be removed without destroying the construction is the
+projection-fibre structure together with admitted compositional
+transport. Without \(p\), there is no declared folding. Without
+\(\mathcal E_x\), there is no carrier of the retained distinction.
+Without \(T_\gamma\), there is no registered action. Without the
+composition law, there is no receipt algebra.
+
+The conceptual division may therefore be summarized as follows:
+\[
+\boxed{
+\text{the envelope carries possibilities,}
+\quad
+\text{transport carries history,}
+\quad
+\text{a closed transport leaves the receipt.}
+}
+\]

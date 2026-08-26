@@ -1,2 +1,334 @@
 \section{Visible Closure as Internal Envelope Action}
+\label{sec:visible-closure}
 
+We now apply the receipt-envelope language to the exact native triangle
+closure law imported from the canonical mechanics.
+
+\subsection{Triangle boundaries}
+
+Let
+\[
+\tau
+\]
+be a native triangle based at
+\[
+x\in X_{12}.
+\]
+Its projected three-step boundary closes at \(x\).
+
+On the canonical orientation double cover, however, the lifted
+three-step return satisfies
+\[
+r_\tau^3
+=
+D^{\omega(\tau)},
+\]
+where
+\[
+\omega(\tau)\in\mathbb F_2
+\]
+is the certified binary triangle holonomy.
+
+Restricting the lifted return to the receipt envelope over \(x\)
+defines
+\[
+R_x(\partial\tau)
+:=
+r_\tau^3|_{\mathcal E_x}.
+\]
+
+Therefore
+\[
+\boxed{
+R_x(\partial\tau)
+=
+D^{\omega(\tau)}|_{\mathcal E_x}.
+}
+\]
+
+This is the first exact realization of a folded receipt.
+
+\subsection{Flat and twisted receipt actions}
+
+If
+\[
+\omega(\tau)=0,
+\]
+then
+\[
+r_\tau^3=1,
+\]
+and hence
+\[
+R_x(\partial\tau)
+=
+1_{\mathcal E_x}.
+\]
+
+The projected path closes and the complete lifted state also closes
+after three steps. No nontrivial folded receipt remains.
+
+If instead
+\[
+\omega(\tau)=1,
+\]
+then
+\[
+r_\tau^3=D\neq1,
+\]
+and therefore
+\[
+R_x(\partial\tau)
+=
+D|_{\mathcal E_x}.
+\]
+
+The projected triangle has returned to its initial visible state, but
+the lifted state has moved to the other member of the same receipt
+envelope.
+
+Only after another three steps does
+\[
+r_\tau^6=1.
+\]
+
+Thus the twisted triangle boundary is a folded return.
+
+\begin{theorem}[Native triangle receipt theorem]
+For every native twelve-section triangle \(\tau\) based at \(x\),
+\[
+\omega(\tau)=0
+\iff
+R_x(\partial\tau)=1_{\mathcal E_x},
+\]
+and
+\[
+\omega(\tau)=1
+\iff
+R_x(\partial\tau)=D|_{\mathcal E_x}.
+\]
+Hence the canonical binary triangle holonomy is equivalently the
+identity or nonidentity class of the internal action induced on the
+receipt envelope by the visibly closed triangle boundary.
+\end{theorem}
+
+\begin{proof}
+The canonical lifted closure theorem gives
+\[
+r_\tau^3=D^{\omega(\tau)}.
+\]
+Restriction to the fibre over the returned base state gives
+\[
+R_x(\partial\tau)
+=
+D^{\omega(\tau)}|_{\mathcal E_x}.
+\]
+Since
+\[
+\omega(\tau)\in\{0,1\},
+\]
+the two cases are exactly the identity and the nonidentity deck
+translation.
+\end{proof}
+
+\subsection{Exact census}
+
+The canonical triangle census contains
+\[
+160
+\]
+native triangles, divided into
+\[
+88
+\]
+flat and
+\[
+72
+\]
+twisted cases.
+
+Accordingly, the receipt-envelope classification contains
+\[
+88
+\]
+identity closed-path actions and
+\[
+72
+\]
+nonidentity closed-path actions.
+
+FRE-002 tested the receipt action over all twelve possible base
+envelopes and both possible starting representatives. The resulting
+triangle-envelope census contained
+\[
+160\cdot12=1920
+\]
+induced envelope actions. Testing both representatives of every
+two-element envelope gave
+\[
+160\cdot12\cdot2=3840
+\]
+representative-level action tests.
+
+There were zero failures of:
+
+\begin{enumerate}
+\item projected return to the base state;
+\item preservation of the return envelope;
+\item bijectivity of the internal action;
+\item representative independence;
+\item the flat-to-identity classification; and
+\item the twisted-to-deck classification.
+\end{enumerate}
+
+The result does not rediscover the \(88/72\) census. That census is
+canonical input. What FRE-002 establishes is its exact
+receipt-envelope interpretation.
+
+\subsection{The receipt does not belong to a representative}
+
+Consider a twisted triangle. Starting from one envelope representative,
+\[
+(x,0),
+\]
+the three-step lifted return gives
+\[
+(x,0)\longmapsto(x,1).
+\]
+
+Starting instead from
+\[
+(x,1),
+\]
+the same closed path gives
+\[
+(x,1)\longmapsto(x,0).
+\]
+
+The two coordinate trajectories differ, but they determine the same
+intrinsic envelope automorphism:
+\[
+D|_{\mathcal E_x}.
+\]
+
+Thus the receipt is not the statement that a particular coordinate
+became \(1\). The receipt is the nonidentity translation of the torsor.
+
+This distinction is essential because the sheet origin is not
+intrinsic.
+
+\subsection{Ablating the receipt}
+
+FRE-002 also tests an identity-action null in which every visibly
+closed triangle is forced to act trivially on its envelope.
+
+Under this ablation, all
+\[
+88
+\]
+flat cases remain correctly classified, because their canonical
+receipt is already the identity.
+
+All
+\[
+72
+\]
+twisted distinctions disappear.
+
+Thus the internal envelope action is not redundant bookkeeping. It is
+exactly the structure that distinguishes projected closure from
+complete lifted closure in the twisted sector.
+
+\subsection{What is folded}
+
+The terminology can now be made precise.
+
+For a twisted triangle, projection identifies
+\[
+(x,0)
+\]
+and
+\[
+(x,1)
+\]
+with the same visible state \(x\).
+
+The projected path therefore closes after three steps even though the
+complete lifted path has moved from one envelope element to the other.
+
+The distinction has not vanished. It has been folded into the fibre of
+the projection.
+
+The folded receipt is the action
+\[
+D|_{\mathcal E_x}
+\]
+that records this retained distinction.
+
+Thus:
+\[
+\boxed{
+\text{visible closure}
+\not\Rightarrow
+\text{trivial envelope action}.
+}
+\]
+
+This is the defining phenomenon of a folded return.
+
+\subsection{Receipt versus closure depth}
+
+The receipt and the complete closure depth are related but should not
+be identified.
+
+In the binary twelve-section example,
+\[
+R_x(\partial\tau)=1
+\]
+corresponds to three-step complete return, while
+\[
+R_x(\partial\tau)=D
+\]
+requires a second traversal before complete return:
+\[
+D^2=1.
+\]
+
+Hence
+\[
+3\longrightarrow6
+\]
+is a consequence of the order-two receipt in this particular
+construction.
+
+The general definition of folded receipt does not require recurrence
+doubling. A receipt of another finite order, or a noninvertible receipt
+endomorphism, would have a different closure structure.
+
+The invariant concept is therefore not the numerical pair \(3,6\).
+It is the existence of a nontrivial internal action after visible
+closure.
+
+\subsection{First synthesis}
+
+The twelve-section example now separates three objects that can easily
+be conflated:
+\[
+\boxed{
+\begin{aligned}
+\text{visible state} &:\quad x,\\
+\text{receipt envelope} &:\quad \mathcal E_x=p^{-1}(x),\\
+\text{folded receipt} &:\quad R_x(\gamma).
+\end{aligned}
+}
+\]
+
+The visible state records where the projection has returned.
+
+The envelope records which complete states lie over that visible state.
+
+The receipt records what the closed registered history has done within
+that envelope.
+
+This distinction will allow us to ask a finer question in the next
+sections: how much history can an envelope actually distinguish?
