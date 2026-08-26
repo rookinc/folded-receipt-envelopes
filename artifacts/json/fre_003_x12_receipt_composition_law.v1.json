@@ -1,0 +1,73 @@
+{
+  "artifact_id": "fre_003_x12_receipt_composition_law",
+  "audit_pass": true,
+  "boundary": [
+    "Paper 10 supplies the canonical binary deck receipt.",
+    "FRE-001 supplies the C2-torsor interpretation.",
+    "FRE-002 supplies the closed-path envelope-action interpretation.",
+    "FRE-003 proves the receipt-action composition law.",
+    "Binary cancellation does not imply equality of complete histories.",
+    "No higher receipt-resolution object is inferred here.",
+    "No identification with Delta, K, r1, or Thalean time is made.",
+    "No physical interpretation is made."
+  ],
+  "canonical_input": "Quantum Relativity Paper 10",
+  "checks": {
+    "all_12_envelopes_tested": true,
+    "associativity_holds": true,
+    "complete_binary_composition_table_tested": true,
+    "composite_receipt_is_representative_independent": true,
+    "composition_has_zero_failures": true,
+    "composition_never_escapes_base_envelope": true,
+    "composition_table_is_C2": true,
+    "identity_law_holds": true,
+    "identity_null_collapses_two_action_classes_to_one": true,
+    "inverse_law_holds": true,
+    "receipt_action_is_homomorphic": true,
+    "two_nontrivial_receipts_cancel_binary_action": true
+  },
+  "composition_table": [
+    {
+      "composite_receipt": 0,
+      "first_receipt": 0,
+      "second_receipt": 0
+    },
+    {
+      "composite_receipt": 1,
+      "first_receipt": 0,
+      "second_receipt": 1
+    },
+    {
+      "composite_receipt": 1,
+      "first_receipt": 1,
+      "second_receipt": 0
+    },
+    {
+      "composite_receipt": 0,
+      "first_receipt": 1,
+      "second_receipt": 1
+    }
+  ],
+  "counts": {
+    "associativity_failure_count": 0,
+    "base_escape_failure_count": 0,
+    "composition_failure_count": 0,
+    "composition_test_row_count": 96,
+    "envelope_count": 12,
+    "homomorphism_failure_count": 0,
+    "identity_failure_count": 0,
+    "inverse_failure_count": 0,
+    "null_action_class_count_per_envelope": 1,
+    "representative_independence_failure_count": 0
+  },
+  "depends_on_paper13": [
+    "fre_001_x12_receipt_envelope_torsor",
+    "fre_002_x12_closed_path_envelope_action"
+  ],
+  "double_nontrivial_returns_identity": true,
+  "new_paper13_claim": "The binary closed-path receipt acts compositionally on each X12 receipt envelope. The assignment from binary receipt class to torsor automorphism is a faithful C2 action, with composition corresponding exactly to addition modulo two.",
+  "status": "paper13_theorem_candidate",
+  "theorem_candidate": "For each X12 receipt envelope E_x, the binary receipt assignment rho_x : C2 -> Aut(E_x) is a faithful group action. For composable closed receipt-bearing paths, rho_x(a+b) = rho_x(b) o rho_x(a). In particular, two nontrivial binary receipts compose to the identity envelope action.",
+  "verdict": "x12_folded_receipts_form_compositional_C2_envelope_action",
+  "version": 1
+}
