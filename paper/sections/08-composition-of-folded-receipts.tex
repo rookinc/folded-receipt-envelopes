@@ -1,0 +1,327 @@
+\section{Receipt Resolution}
+\label{sec:receipt-resolution}
+
+The receipt representation determines not only which closed histories
+act nontrivially, but also which histories a given envelope can
+distinguish from one another.
+
+This motivates a notion of receipt resolution.
+
+\subsection{Definition of receipt resolution}
+
+Let
+\[
+R_x:
+\mathcal P(x,x)
+\longrightarrow
+\operatorname{Aut}(\mathcal E_x)
+\]
+be the receipt representation of a reversible folded receipt system,
+and let
+\[
+K_x=\ker R_x.
+\]
+
+\begin{definition}[Receipt resolution]
+The receipt resolution at \(x\) is the quotient
+\[
+\operatorname{Res}_{\mathcal E}(x)
+:=
+\mathcal P(x,x)/K_x.
+\]
+\end{definition}
+
+By the Receipt Representation Theorem,
+\[
+\boxed{
+\operatorname{Res}_{\mathcal E}(x)
+\cong
+\operatorname{im}R_x.
+}
+\]
+
+Thus receipt resolution may be described either as a quotient of
+closed histories or as the group of distinct receipt actions actually
+realized on the envelope.
+
+The first description emphasizes what has been forgotten.
+
+The second emphasizes what remains distinguishable.
+
+\subsection{Resolution is relative to an envelope}
+
+Receipt resolution is not an absolute property of a history group.
+
+The same history group can act on different envelopes through
+different representations, producing different kernels and therefore
+different resolutions.
+
+For example, FRE-008 compares two representations of \(C_4\).
+
+In the first,
+\[
+C_4\longrightarrow C_2
+\]
+acts through parity. Its kernel has order two, so
+\[
+\operatorname{Res}_{\mathcal E}(x)
+\cong
+C_2.
+\]
+
+In the second, \(C_4\) acts faithfully on a four-element envelope by a
+four-cycle:
+\[
+C_4\longrightarrow C_4.
+\]
+The kernel is trivial, and
+\[
+\operatorname{Res}_{\mathcal E}(x)
+\cong
+C_4.
+\]
+
+The history group is the same in both cases. The receipt resolution is
+not.
+
+Hence
+\[
+\boxed{
+\text{history group}
+\not\Rightarrow
+\text{receipt resolution}.
+}
+\]
+
+The representation is load-bearing.
+
+\subsection{The binary resolution obstruction}
+
+The twelve-section receipt envelope provides the canonical binary
+example.
+
+Let \(d\) denote one occurrence of the nontrivial receipt action
+\[
+D|_{\mathcal E_x}.
+\]
+Repeated copies act as
+\[
+D^n.
+\]
+
+Since
+\[
+D^2=1,
+\]
+one has
+\[
+D^{2k}=1
+\]
+and
+\[
+D^{2k+1}=D
+\]
+for every
+\[
+k\geq0.
+\]
+
+Therefore the binary envelope distinguishes only the parity of the
+number of repeated nontrivial receipt actions:
+\[
+n
+\longmapsto
+n\bmod2.
+\]
+
+Equivalently,
+\[
+0\sim2\sim4\sim\cdots
+\]
+and
+\[
+1\sim3\sim5\sim\cdots
+\]
+at binary receipt resolution.
+
+\begin{theorem}[Binary receipt resolution obstruction]
+For the canonical two-element \(C_2\)-torsor envelope, repeated copies
+of the nontrivial receipt action factor through parity:
+\[
+D^n
+=
+\begin{cases}
+1, & n\equiv0\pmod2,\\
+D, & n\equiv1\pmod2.
+\end{cases}
+\]
+Consequently the binary envelope does not reconstruct accumulated
+receipt multiplicity.
+\end{theorem}
+
+\begin{proof}
+The result follows immediately from
+\[
+D^2=1.
+\]
+Every even power reduces to the identity and every odd power reduces
+to \(D\).
+\end{proof}
+
+\subsection{Finite audit of the obstruction}
+
+FRE-004 audited the repeated binary action for multiplicities
+\[
+0\leq n\leq64
+\]
+over all twelve envelopes and both representatives.
+
+The audit contained
+\[
+65
+\]
+tested multiplicities and
+\[
+1560
+\]
+representative-level actions.
+
+Exactly two action signatures occurred.
+
+The map from multiplicity to envelope action was noninjective:
+\[
+D^0=D^2,
+\qquad
+D^1=D^3.
+\]
+
+At the same time,
+\[
+D^0\neq D^1.
+\]
+
+The finite census contained
+\[
+1024
+\]
+distinct multiplicity collisions, all between multiplicities of the
+same parity. No opposite-parity collision occurred.
+
+The finite scan is not the proof of the unbounded statement. The
+unbounded result follows algebraically from \(D^2=1\). The scan is a
+consistency witness for the implementation of the receipt action.
+
+\subsection{Loss at one level can coexist with retention at another}
+
+The binary obstruction illustrates a central feature of folded receipt
+systems.
+
+Relative to the visible projection, the nontrivial action
+\[
+D
+\]
+is retained information. It distinguishes two histories whose visible
+endpoints agree.
+
+Relative to a finer history capable of distinguishing multiplicity,
+however, the same binary envelope is lossy:
+\[
+D^0=D^2.
+\]
+
+Thus the same finite structure can simultaneously be:
+
+\begin{enumerate}
+\item more informative than a coarser projection; and
+\item less informative than a finer registered history.
+\end{enumerate}
+
+There is therefore no contradiction in saying that an envelope
+retains information while also having finite resolution.
+
+Retention and loss are both relative to declared maps.
+
+\subsection{Receipt resolution need not be binary}
+
+FRE-007 tested a nonbinary example
+\[
+C_6\longrightarrow C_3.
+\]
+
+Its kernel has order two, but its receipt image has order three:
+\[
+\operatorname{Res}_{\mathcal E}(x)
+\cong
+C_3.
+\]
+
+Thus the existence of a nontrivial receipt kernel does not imply parity
+resolution.
+
+Likewise, the faithful \(S_3\) example has
+\[
+K_x=\{1\}
+\]
+and
+\[
+\operatorname{Res}_{\mathcal E}(x)
+\cong
+S_3.
+\]
+
+Receipt resolution can therefore be binary, higher cyclic, or
+nonabelian.
+
+The general concept is the quotient
+\[
+\mathcal P(x,x)/K_x,
+\]
+not reduction modulo two.
+
+\subsection{Resolution versus multiplicity}
+
+The distinction is worth stating carefully.
+
+A receipt envelope does not in general count how many nontrivial
+histories have occurred. Nor does the abstract theory require an
+integer-valued multiplicity observable.
+
+Instead, it distinguishes histories according to the equivalence
+relation
+\[
+\gamma\sim_x\gamma'
+\iff
+R_x(\gamma)=R_x(\gamma').
+\]
+
+Only in a particular representation may this equivalence admit a
+simple description such as parity.
+
+Accordingly, the binary law
+\[
+n\mapsto n\bmod2
+\]
+must not be promoted into a universal theory of receipt accumulation.
+
+\subsection{Resolution as retained history class}
+
+The structural meaning of receipt resolution is therefore
+\[
+\boxed{
+\operatorname{Res}_{\mathcal E}(x)
+=
+\frac{\text{admitted closed histories at }x}
+{\text{histories invisible to }\mathcal E_x}.
+}
+\]
+
+This quotient tells us exactly what the envelope can remember about
+closed registered history.
+
+It does not tell us the complete history.
+
+It tells us the history class that survives at the chosen finite
+resolution.
+
+The next section separates this history quotient from the state
+quotient produced by the original projection.

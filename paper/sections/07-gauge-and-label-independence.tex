@@ -1,0 +1,336 @@
+\section{Receipt Representation and Kernel}
+\label{sec:receipt-representation}
+
+The preceding sections identified a folded receipt with the internal
+action induced on a projection fibre by a visibly closed admitted path.
+We now determine the algebra carried by all such closed paths at a
+fixed visible state.
+
+\subsection{The loop group at a base state}
+
+Let
+\[
+\mathfrak E=(\widetilde X,X,p,\mathcal P,T)
+\]
+be a reversible folded receipt system, and fix
+\[
+x\in X.
+\]
+
+Because the admitted path structure is now a groupoid, the loops
+\[
+\mathcal P(x,x)
+\]
+form the isotropy group at \(x\).
+
+Each
+\[
+\gamma\in\mathcal P(x,x)
+\]
+induces a bijective transport
+\[
+T_\gamma:\mathcal E_x\longrightarrow\mathcal E_x.
+\]
+
+By definition,
+\[
+R_x(\gamma):=T_\gamma.
+\]
+
+Hence
+\[
+R_x(\gamma)
+\in
+\operatorname{Aut}(\mathcal E_x).
+\]
+
+\subsection{The receipt representation}
+
+The transport laws immediately imply algebraic structure.
+
+For the identity loop,
+\[
+R_x(1_x)
+=
+T_{1_x}
+=
+1_{\mathcal E_x}.
+\]
+
+For
+\[
+\gamma_1,\gamma_2\in\mathcal P(x,x),
+\]
+composition gives
+\[
+R_x(\gamma_2\circ\gamma_1)
+=
+T_{\gamma_2\circ\gamma_1}
+=
+T_{\gamma_2}\circ T_{\gamma_1}.
+\]
+Therefore
+\[
+R_x(\gamma_2\circ\gamma_1)
+=
+R_x(\gamma_2)\circ R_x(\gamma_1).
+\]
+
+Since transport is reversible,
+\[
+R_x(\gamma^{-1})
+=
+R_x(\gamma)^{-1}.
+\]
+
+We therefore obtain the central representation theorem.
+
+\begin{theorem}[Receipt representation theorem]
+For every base state \(x\) in a reversible folded receipt system, the
+folded-receipt map
+\[
+R_x:
+\mathcal P(x,x)
+\longrightarrow
+\operatorname{Aut}(\mathcal E_x)
+\]
+is a group homomorphism.
+\end{theorem}
+
+\begin{proof}
+Identity preservation and compatibility with multiplication follow
+directly from the identity and composition laws for \(T\). Since the
+path category is a groupoid and transport is bijective, inverse paths
+are carried to inverse automorphisms. Hence \(R_x\) is a group
+homomorphism.
+\end{proof}
+
+The theorem separates the history group from the action visible at
+envelope resolution. The two need not be isomorphic.
+
+\subsection{The receipt kernel}
+
+Define
+\[
+K_x
+:=
+\ker R_x.
+\]
+
+Thus
+\[
+K_x
+=
+\{
+\gamma\in\mathcal P(x,x):
+R_x(\gamma)=1_{\mathcal E_x}
+\}.
+\]
+
+\begin{definition}[Receipt-invisible loop]
+A loop
+\[
+\gamma\in\mathcal P(x,x)
+\]
+is receipt-invisible at \(x\) when
+\[
+\gamma\in K_x.
+\]
+\end{definition}
+
+Such a loop is not being declared an empty history. It is a history
+whose induced action is trivial at the resolution of the chosen
+receipt envelope.
+
+This distinction is essential. A nontrivial loop in
+\[
+\mathcal P(x,x)
+\]
+may belong to
+\[
+K_x.
+\]
+The envelope then fails to distinguish that loop from the identity
+loop even though the histories remain distinct in the admitted path
+group.
+
+\subsection{Receipt equivalence of histories}
+
+The receipt representation induces an equivalence relation on loops.
+
+\begin{definition}[Receipt equivalence]
+For
+\[
+\gamma,\gamma'\in\mathcal P(x,x),
+\]
+write
+\[
+\gamma\sim_x\gamma'
+\]
+when
+\[
+R_x(\gamma)=R_x(\gamma').
+\]
+\end{definition}
+
+This relation has an exact kernel characterization.
+
+\begin{theorem}[Kernel-coset characterization]
+For
+\[
+\gamma,\gamma'\in\mathcal P(x,x),
+\]
+one has
+\[
+\gamma\sim_x\gamma'
+\]
+if and only if
+\[
+\gamma'^{-1}\circ\gamma
+\in
+K_x.
+\]
+\end{theorem}
+
+\begin{proof}
+Since \(R_x\) is a homomorphism,
+\[
+R_x(\gamma'^{-1}\circ\gamma)
+=
+R_x(\gamma')^{-1}R_x(\gamma).
+\]
+This equals the identity precisely when
+\[
+R_x(\gamma)=R_x(\gamma').
+\]
+By definition of the kernel, this is equivalent to
+\[
+\gamma'^{-1}\circ\gamma\in K_x.
+\]
+\end{proof}
+
+Thus receipt-equivalent histories are exactly histories lying in the
+same coset of the receipt kernel.
+
+\subsection{The quotient seen by the envelope}
+
+The First Isomorphism Theorem now gives
+\[
+\boxed{
+\mathcal P(x,x)/K_x
+\cong
+\operatorname{im}R_x.
+}
+\]
+
+This quotient has a direct interpretation.
+
+The full loop group
+\[
+\mathcal P(x,x)
+\]
+contains all admitted closed histories based at \(x\).
+
+The kernel
+\[
+K_x
+\]
+contains precisely those distinctions erased at receipt-envelope
+resolution.
+
+The quotient
+\[
+\mathcal P(x,x)/K_x
+\]
+therefore records exactly the closed-history distinctions that remain
+visible to the envelope.
+
+This is not the same quotient as the original state projection
+\[
+p:\widetilde X\to X.
+\]
+The state projection identifies complete states. The receipt
+representation identifies histories.
+
+We will formalize that distinction in Section~\ref{sec:state-history-folding}.
+
+\subsection{Faithful and nonfaithful receipt representations}
+
+If
+\[
+K_x=\{1_x\},
+\]
+then \(R_x\) is faithful. Distinct admitted loops induce distinct
+receipt actions.
+
+If instead
+\[
+|K_x|>1,
+\]
+then the representation is nonfaithful. Some distinct histories become
+indistinguishable at envelope resolution.
+
+FRE-007 tested both possibilities.
+
+A faithful binary example realizes
+\[
+C_2\longrightarrow C_2
+\]
+with trivial kernel.
+
+A nonfaithful example realizes
+\[
+C_4\longrightarrow C_2
+\]
+with kernel of order two.
+
+A further example realizes
+\[
+C_6\longrightarrow C_3,
+\]
+again with kernel of order two.
+
+Finally, a faithful nonabelian example realizes the natural action
+\[
+S_3\longrightarrow S_3.
+\]
+
+All four finite representation audits passed.
+
+These examples are logical witnesses for the general theorem. They are
+not asserted to be additional constructions inside Quantum Relativity.
+
+\subsection{The theorem is not intrinsically binary}
+
+The examples show why the general receipt theory should not be defined
+around \(C_2\).
+
+A folded receipt representation may be faithful or nonfaithful. Its
+image may have order greater than two. Its history group may be
+nonabelian.
+
+The binary twelve-section example is therefore one particularly clean
+regular realization of a more general structure.
+
+The invariant content is the homomorphism
+\[
+R_x:
+\mathcal P(x,x)
+\longrightarrow
+\operatorname{Aut}(\mathcal E_x),
+\]
+not the assumption that its image must be \(C_2\).
+
+\subsection{History modulo the receipt kernel}
+
+The preceding results may be summarized in one statement:
+\[
+\boxed{
+\text{an envelope does not remember a history;}
+\quad
+\text{it remembers its history class modulo the receipt kernel.}
+}
+\]
+
+This observation leads naturally to a quantitative structural notion:
+the resolution at which the envelope distinguishes closed histories.

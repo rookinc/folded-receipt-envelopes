@@ -1,0 +1,371 @@
+\section{State Folding and History Folding}
+\label{sec:state-history-folding}
+
+A folded receipt system contains two distinct forgetful operations.
+
+The original projection identifies complete states.
+
+The receipt representation identifies closed histories.
+
+These operations are related by the envelope architecture, but they are
+not the same quotient and neither determines the other in general.
+
+\subsection{State folding}
+
+Let
+\[
+p:\widetilde X\longrightarrow X
+\]
+be the finite projection of a folded receipt system.
+
+Define an equivalence relation on complete states by
+\[
+\widetilde x\sim_p\widetilde y
+\]
+if and only if
+\[
+p(\widetilde x)=p(\widetilde y).
+\]
+
+The equivalence class over \(x\) is precisely the receipt envelope
+\[
+\mathcal E_x=p^{-1}(x).
+\]
+
+Thus the visible state space is the quotient of complete states by
+projection equivalence:
+\[
+\boxed{
+\widetilde X/\!\sim_p
+\cong
+X.
+}
+\]
+
+This is \emph{state folding}.
+
+It answers the question:
+
+\begin{quote}
+Which complete states become indistinguishable under the declared
+projection?
+\end{quote}
+
+\subsection{History folding}
+
+Now fix
+\[
+x\in X
+\]
+in a reversible folded receipt system.
+
+The receipt representation
+\[
+R_x:
+\mathcal P(x,x)
+\longrightarrow
+\operatorname{Aut}(\mathcal E_x)
+\]
+defines another equivalence relation:
+\[
+\gamma\sim_R\gamma'
+\]
+if and only if
+\[
+R_x(\gamma)=R_x(\gamma').
+\]
+
+By the kernel-coset theorem,
+\[
+\gamma\sim_R\gamma'
+\]
+if and only if
+\[
+\gamma'^{-1}\circ\gamma
+\in
+K_x.
+\]
+
+Therefore
+\[
+\boxed{
+\mathcal P(x,x)/\!\sim_R
+\cong
+\mathcal P(x,x)/K_x
+\cong
+\operatorname{im}R_x.
+}
+\]
+
+This is \emph{history folding}.
+
+It answers a different question:
+
+\begin{quote}
+Which closed admitted histories become indistinguishable at the
+resolution of the receipt envelope?
+\end{quote}
+
+\subsection{Two different quotients}
+
+The distinction can be displayed schematically:
+\[
+\begin{array}{ccc}
+\widetilde X
+& \xrightarrow{\text{state folding}} &
+X
+\\[6pt]
+\mathcal P(x,x)
+& \xrightarrow{\text{history folding}} &
+\operatorname{im}R_x.
+\end{array}
+\]
+
+The upper quotient acts on states.
+
+The lower quotient acts on histories.
+
+The receipt envelope sits at the interface. It is created as a fibre of
+the state projection, but its automorphism structure determines a
+finite resolution of history.
+
+This gives the word \emph{envelope} a precise role: it is the finite
+carrier through which state folding acquires a history-sensitive
+internal action.
+
+\subsection{State folding does not determine history folding}
+
+FRE-008 tests systems with identical state-folding signatures but
+different receipt representations.
+
+Consider four visible states, each with a two-element fibre. The state
+projection therefore has fibre signature
+\[
+(2,2,2,2).
+\]
+
+This same state folding can support a faithful binary receipt
+representation
+\[
+C_2\longrightarrow C_2,
+\]
+a nonfaithful parity representation
+\[
+C_4\longrightarrow C_2,
+\]
+or a trivial representation
+\[
+C_4\longrightarrow C_1.
+\]
+
+The state fibres are unchanged.
+
+The history resolution changes.
+
+Therefore
+\[
+\boxed{
+\text{state folding}
+\not\Rightarrow
+\text{history folding}.
+}
+\]
+
+Knowledge of the projection fibres alone is insufficient to recover
+the receipt representation.
+
+\subsection{Receipt type does not determine state folding}
+
+The converse failure is equally important.
+
+Two systems may realize isomorphic receipt images while having
+different visible state spaces.
+
+For example, FRE-008 compares systems with
+\[
+12
+\]
+and
+\[
+900
+\]
+visible states, each carrying binary receipt type
+\[
+C_2.
+\]
+
+Thus
+\[
+\boxed{
+\text{same receipt type}
+\not\Rightarrow
+\text{same state projection}.
+}
+\]
+
+This logical witness mirrors an important feature of the two canonical
+examples studied in this paper. Their common binary receipt
+architecture does not identify their underlying state spaces.
+
+\subsection{Receipt type does not determine envelope cardinality}
+
+Even the size of an individual envelope is not determined by receipt
+type.
+
+A group of type
+\[
+C_2
+\]
+may act nontrivially on a two-element envelope by one swap,
+\[
+(0\ 1),
+\]
+or on a four-element envelope by simultaneous swaps,
+\[
+(0\ 1)(2\ 3).
+\]
+
+Both realized receipt images have abstract group type
+\[
+C_2,
+\]
+but the envelopes have different cardinalities.
+
+Hence
+\[
+\boxed{
+\text{same receipt type}
+\not\Rightarrow
+\text{same envelope size}.
+}
+\]
+
+Receipt type classifies the resolved action group, not the carrier on
+which that group happens to act.
+
+\subsection{The same history group can have different resolutions}
+
+The example
+\[
+C_4\longrightarrow C_2
+\]
+versus
+\[
+C_4\longrightarrow C_4
+\]
+shows another independence.
+
+The domain history group is identical.
+
+The first representation has kernel of order two and receipt
+resolution
+\[
+C_2.
+\]
+
+The second is faithful and has receipt resolution
+\[
+C_4.
+\]
+
+Thus
+\[
+\boxed{
+\text{same history group}
+\not\Rightarrow
+\text{same receipt resolution}.
+}
+\]
+
+Again, the representation is the essential structure.
+
+\subsection{Receipt operation versus receipt type}
+
+These distinctions motivate a useful invariant.
+
+\begin{definition}[Receipt type]
+For a base state \(x\) in a reversible folded receipt system, the
+receipt type at \(x\) is the group-isomorphism class
+\[
+\operatorname{Type}_R(x)
+:=
+[\operatorname{im}R_x]_{\cong}.
+\]
+\end{definition}
+
+Receipt type deliberately forgets the concrete identity of the
+receipt operation.
+
+Two receipt representations may have isomorphic images without acting
+on the same state space, the same envelope, or even the same history
+group.
+
+Accordingly,
+\[
+\operatorname{Type}_R(x)=C_2
+\]
+means that the resolved receipt actions form a group isomorphic to
+\(C_2\).
+
+It does not mean that every such realization uses one universal
+involution.
+
+\subsection{Why this distinction matters for the canonical examples}
+
+The twelve-section orientation cover carries the concrete deck
+operation
+\[
+D.
+\]
+
+The registered \(G_{1800}\to G_{900}\) construction carries the
+distinct central involution
+\[
+\Delta.
+\]
+
+The present theory does not identify
+\[
+D=\Delta.
+\]
+
+Nor does it identify their state spaces, path systems, or recurrence
+scales.
+
+What may be compared is their structural receipt type.
+
+Both can instantiate binary regular receipt-envelope architecture while
+remaining different finite constructions.
+
+Thus the proper statement is not
+\[
+\text{same receipt},
+\]
+but rather
+\[
+\boxed{
+\text{same receipt type}.
+}
+\]
+
+This is exactly the level of abstraction required to compare finite
+registered-return phenomena without collapsing their provenance.
+
+\subsection{Projection identifies states; receipt identifies histories}
+
+We may now summarize the distinction:
+\[
+\boxed{
+\text{projection identifies states;}
+\quad
+\text{the receipt representation identifies histories.}
+}
+\]
+
+State folding tells us what the visible state forgets.
+
+History folding tells us what the envelope forgets.
+
+The next section asks whether receipt type depends on the arbitrary
+choice of base state, or whether transport carries it coherently across
+a connected folded receipt system.

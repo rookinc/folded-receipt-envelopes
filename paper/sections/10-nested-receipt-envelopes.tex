@@ -1,0 +1,399 @@
+\section{Transport and Receipt Type}
+\label{sec:transport-receipt-type}
+
+Receipt type was defined in the preceding section at a chosen base
+state. We now show that, in a connected reversible folded receipt
+system, its isomorphism class does not depend on that choice.
+
+The mechanism is conjugation by envelope transport.
+
+\subsection{Moving the base state}
+
+Let
+\[
+\alpha:x\longrightarrow y
+\]
+be an admitted reversible path.
+
+Transport along \(\alpha\) gives a bijection
+\[
+T_\alpha:
+\mathcal E_x
+\overset{\sim}{\longrightarrow}
+\mathcal E_y.
+\]
+
+Let
+\[
+\gamma:x\longrightarrow x
+\]
+be an admitted loop at \(x\).
+
+Using the usual right-to-left convention for path composition, the
+corresponding transported loop at \(y\) is
+\[
+\alpha\circ\gamma\circ\alpha^{-1}
+:
+y\longrightarrow y.
+\]
+
+\subsection{Conjugation of receipt actions}
+
+By compositional transport,
+\[
+T_{\alpha\circ\gamma\circ\alpha^{-1}}
+=
+T_\alpha
+\circ
+T_\gamma
+\circ
+T_{\alpha^{-1}}.
+\]
+
+Since the system is reversible,
+\[
+T_{\alpha^{-1}}
+=
+T_\alpha^{-1}.
+\]
+
+Since
+\[
+T_\gamma=R_x(\gamma),
+\]
+we obtain
+\[
+\boxed{
+R_y(
+\alpha\circ\gamma\circ\alpha^{-1}
+)
+=
+T_\alpha
+R_x(\gamma)
+T_\alpha^{-1}.
+}
+\]
+
+Thus changing the base state conjugates the concrete receipt action
+through the transport bijection between the two envelopes.
+
+\begin{theorem}[Receipt transport theorem]
+Let \(x\) and \(y\) lie in the same connected component of a reversible
+folded receipt system, and let
+\[
+\alpha:x\longrightarrow y
+\]
+be an admitted path. Then transport by \(T_\alpha\) conjugates the
+receipt image at \(x\) onto the receipt image at \(y\):
+\[
+\operatorname{im}R_y
+=
+T_\alpha
+(\operatorname{im}R_x)
+T_\alpha^{-1}.
+\]
+Consequently,
+\[
+\operatorname{im}R_x
+\cong
+\operatorname{im}R_y.
+\]
+\end{theorem}
+
+\begin{proof}
+Every loop at \(x\) is carried by
+\[
+\gamma
+\longmapsto
+\alpha\circ\gamma\circ\alpha^{-1}
+\]
+to a loop at \(y\), with inverse induced by \(\alpha^{-1}\).
+The receipt conjugation formula therefore carries
+\(\operatorname{im}R_x\) into \(\operatorname{im}R_y\).
+Applying the same argument with \(\alpha^{-1}\) gives the reverse
+inclusion. Hence the receipt images are conjugate and therefore
+isomorphic.
+\end{proof}
+
+\subsection{Receipt type is a component invariant}
+
+Recall that
+\[
+\operatorname{Type}_R(x)
+=
+[\operatorname{im}R_x]_{\cong}.
+\]
+
+The Receipt Transport Theorem gives
+\[
+\operatorname{Type}_R(x)
+=
+\operatorname{Type}_R(y)
+\]
+whenever \(x\) and \(y\) belong to the same connected transport
+component.
+
+We may therefore promote the pointwise definition to the component.
+
+\begin{definition}[Component receipt type]
+Let \(C\) be a connected component of a reversible folded receipt
+system. Define
+\[
+\operatorname{Type}_R(C)
+:=
+\operatorname{Type}_R(x)
+\]
+for any
+\[
+x\in C.
+\]
+\end{definition}
+
+The preceding theorem shows that this is well-defined up to group
+isomorphism.
+
+Receipt type therefore belongs to the connected transport
+architecture, not to an arbitrary choice of base state.
+
+\subsection{Transport of the receipt kernel}
+
+The kernel transforms coherently as well.
+
+Let
+\[
+K_x=\ker R_x.
+\]
+
+If
+\[
+\gamma\in K_x,
+\]
+then
+\[
+R_x(\gamma)=1_{\mathcal E_x}.
+\]
+
+Conjugating gives
+\[
+R_y(
+\alpha\circ\gamma\circ\alpha^{-1}
+)
+=
+T_\alpha
+1_{\mathcal E_x}
+T_\alpha^{-1}
+=
+1_{\mathcal E_y}.
+\]
+
+Hence the transported loop belongs to
+\[
+K_y.
+\]
+
+Applying the same argument with \(\alpha^{-1}\) gives the reverse
+correspondence.
+
+The receipt-invisible histories therefore move coherently with the
+receipt-visible histories.
+
+The kernels at different base states need not be literally the same
+subset of one universal loop group. They correspond under the
+base-change isomorphism induced by admitted transport.
+
+\subsection{Transport of receipt resolution}
+
+Since
+\[
+\operatorname{Res}_{\mathcal E}(x)
+=
+\mathcal P(x,x)/K_x
+\cong
+\operatorname{im}R_x,
+\]
+and the receipt images at \(x\) and \(y\) are isomorphic, one obtains
+\[
+\boxed{
+\operatorname{Res}_{\mathcal E}(x)
+\cong
+\operatorname{Res}_{\mathcal E}(y).
+}
+\]
+
+Receipt resolution is therefore also a connected-component invariant
+up to group isomorphism.
+
+A connected reversible folded receipt system consequently has a
+coherent finite history resolution even though its individual
+envelopes lie over different visible states.
+
+\subsection{A nonabelian transport audit}
+
+For an abelian receipt image such as
+\[
+C_2,
+\]
+conjugation can appear trivial. FRE-009 therefore tested the transport
+theorem on a nonabelian receipt image.
+
+The audit used three envelopes,
+\[
+\mathcal E_A,
+\qquad
+\mathcal E_B,
+\qquad
+\mathcal E_C,
+\]
+connected by nontrivial transport bijections, with receipt image
+\[
+S_3.
+\]
+
+Across all ordered base pairs and all receipt actions, FRE-009
+performed
+\[
+54
+\]
+receipt-transport tests.
+
+There were zero receipt-conjugation failures and zero round-trip
+failures.
+
+The receipt images at all three base states had order
+\[
+6
+\]
+and were conjugate realizations of \(S_3\).
+
+The purpose of this example is logical rather than canonical. It shows
+that the transport theorem is not an artifact of the commutativity of
+the binary examples. No claim is made that Quantum Relativity realizes
+this \(S_3\) model.
+
+\subsection{Kernel and resolution audit}
+
+FRE-009 also used a nonfaithful history model of order
+\[
+12
+\]
+whose receipt kernel had order
+\[
+2
+\]
+at each of the three base states.
+
+All
+\[
+18
+\]
+kernel-transport tests passed.
+
+The resulting receipt resolution had order
+\[
+6
+\]
+at every base state, matching the order of the receipt image.
+
+Thus the finite audit simultaneously checks:
+
+\begin{enumerate}
+\item conjugation of receipt actions;
+\item coherent transport of receipt-invisible histories; and
+\item invariance of receipt resolution across a connected component.
+\end{enumerate}
+
+\subsection{Disconnected components}
+
+Component invariance does not imply global constancy across a
+disconnected system.
+
+If
+\[
+C_1
+\]
+and
+\[
+C_2
+\]
+are distinct connected components with no admitted transport between
+them, the Receipt Transport Theorem supplies no conjugacy relation
+between their receipt images.
+
+It is therefore possible that
+\[
+\operatorname{Type}_R(C_1)
+\not\cong
+\operatorname{Type}_R(C_2).
+\]
+
+FRE-009 includes this contrast explicitly by adjoining a disconnected
+component of receipt type
+\[
+C_2
+\]
+to the connected \(S_3\)-type witness.
+
+Receipt type is therefore a component invariant, not necessarily a
+global constant of a disconnected folded receipt system.
+
+\subsection{Concrete operation versus structural type}
+
+At two different base states, the realized receipt images may be
+different concrete subsets of
+\[
+\operatorname{Aut}(\mathcal E_x)
+\]
+and
+\[
+\operatorname{Aut}(\mathcal E_y).
+\]
+
+Transport relates those concrete actions by conjugation.
+
+What survives base change is not literal equality of the individual
+automorphisms. It is the isomorphism class of the realized receipt
+group.
+
+This is why receipt type is the appropriate invariant for comparing
+independently constructed folded receipt systems.
+
+\subsection{Component-level synthesis}
+
+For a connected reversible folded receipt system, the theory now
+contains three coherent levels:
+\[
+\boxed{
+\begin{aligned}
+\mathcal E_x
+&=p^{-1}(x),
+\\
+R_x:
+\mathcal P(x,x)
+&\longrightarrow
+\operatorname{Aut}(\mathcal E_x),
+\\
+\operatorname{Type}_R(C)
+&=
+[\operatorname{im}R_x]_{\cong}.
+\end{aligned}
+}
+\]
+
+The first is local to a visible state.
+
+The second records how closed histories act at that state.
+
+The third survives movement through the connected transport component.
+
+In short,
+\[
+\boxed{
+\text{receipt type belongs to the transport component,}
+\quad
+\text{not to the arbitrary choice of base state.}
+}
+\]
+
+We are now equipped to return to the second canonical construction and
+ask whether its distinct registered recurrence instantiates the same
+receipt-envelope architecture.
