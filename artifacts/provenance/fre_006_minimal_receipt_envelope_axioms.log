@@ -1,0 +1,43 @@
+== FRE-006 MINIMAL RECEIPT ENVELOPE AXIOMS ==
+primitive_count: 8
+nonprimitive_property_count: 9
+classification_failure_count: 0
+-- PRIMITIVES --
+PRIMITIVE: complete_state_set
+PRIMITIVE: visible_state_set
+PRIMITIVE: projection_map
+PRIMITIVE: finite_nonempty_fibres
+PRIMITIVE: admitted_path_category
+PRIMITIVE: path_transport
+PRIMITIVE: identity_transport_law
+PRIMITIVE: composition_transport_law
+-- OPTIONAL / STRONGER STRUCTURE --
+OPTIONAL: global_surjectivity -> normalization
+OPTIONAL: transport_bijectivity -> reversible_subclass
+OPTIONAL: receipt_group -> regular_subclass
+OPTIONAL: free_receipt_action -> regular_subclass
+OPTIONAL: transitive_receipt_action -> regular_subclass
+OPTIONAL: two_element_fibres -> binary_subclass
+OPTIONAL: order_two_receipt -> binary_subclass
+OPTIONAL: recurrence_doubling -> binary_example_consequence
+OPTIONAL: receipt_parity -> binary_example_consequence
+-- TAXONOMY --
+CLASS: finite_folded_receipt_system
+CLASS: reversible_folded_receipt_system
+CLASS: regular_folded_receipt_system
+CLASS: binary_regular_folded_receipt_system
+CHECK: primitive_set_is_nonempty: true
+CHECK: all_candidate_primitives_are_required: true
+CHECK: all_stronger_example_properties_are_optional: true
+CHECK: every_primitive_has_an_ablation_consequence: true
+CHECK: closed_receipt_is_defined_as_endomorphism: true
+CHECK: reversible_receipt_is_automorphism: true
+CHECK: general_definition_does_not_require_C2: true
+CHECK: general_definition_does_not_require_torsor: true
+CHECK: general_definition_does_not_require_automorphism: true
+CHECK: general_definition_does_not_assume_nontrivial_receipt: true
+CHECK: both_current_examples_land_in_binary_regular_class: true
+audit_pass: true
+verdict: minimal_folded_receipt_envelope_definition_candidate_recorded
+keeper: The envelope carries possibilities. Transport carries history. A closed transport leaves the receipt.
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_006_minimal_receipt_envelope_axioms.v1.json

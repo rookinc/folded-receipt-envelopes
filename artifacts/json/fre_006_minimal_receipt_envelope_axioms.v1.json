@@ -1,0 +1,234 @@
+{
+  "ablation": {
+    "admitted_path_category": [
+      "path source and target undefined",
+      "path composition undefined",
+      "closed-path notion undefined"
+    ],
+    "complete_state_set": [
+      "projection domain undefined",
+      "fibres undefined",
+      "receipt envelopes undefined"
+    ],
+    "composition_transport_law": [
+      "receipt composition not determined by path composition",
+      "receipt algebra lost"
+    ],
+    "finite_nonempty_fibres": [
+      "finite-envelope claim lost",
+      "empty visible states must be removed or ignored"
+    ],
+    "identity_transport_law": [
+      "stationary path need not have trivial receipt",
+      "functorial transport structure lost"
+    ],
+    "path_transport": [
+      "registered action on fibres undefined",
+      "receipt undefined"
+    ],
+    "projection_map": [
+      "fibres undefined",
+      "envelopes undefined",
+      "visible versus complete distinction undefined"
+    ],
+    "visible_state_set": [
+      "projection codomain undefined",
+      "visible closure undefined",
+      "folding relative to projection undefined"
+    ]
+  },
+  "artifact_id": "fre_006_minimal_receipt_envelope_axioms",
+  "audit_pass": true,
+  "boundary": [
+    "This is an abstract Paper 13 definition audit.",
+    "No new Paper 10 theorem is imported.",
+    "C2 is not part of the general definition.",
+    "Two-element fibres are not part of the general definition.",
+    "Torsor structure is not part of the general definition.",
+    "Bijectivity is reserved for the reversible subclass.",
+    "A receipt group is reserved for the regular subclass.",
+    "Nontrivial receipt existence is not assumed by definition.",
+    "The two current certified examples are binary regular examples.",
+    "No identification between D and Delta is made.",
+    "No identification with K, r1, or Thalean time is made.",
+    "No physical interpretation is made."
+  ],
+  "checks": {
+    "all_candidate_primitives_are_required": true,
+    "all_stronger_example_properties_are_optional": true,
+    "both_current_examples_land_in_binary_regular_class": true,
+    "closed_receipt_is_defined_as_endomorphism": true,
+    "every_primitive_has_an_ablation_consequence": true,
+    "general_definition_does_not_assume_nontrivial_receipt": true,
+    "general_definition_does_not_require_C2": true,
+    "general_definition_does_not_require_automorphism": true,
+    "general_definition_does_not_require_torsor": true,
+    "primitive_set_is_nonempty": true,
+    "reversible_receipt_is_automorphism": true
+  },
+  "consequences": {
+    "closed_path_receipt": "R_x(gamma) := T_gamma for gamma : x -> x",
+    "envelope_definition": "E_x := p^{-1}(x)",
+    "folded_return": "gamma closes visibly at x while R_x(gamma) != id_E_x",
+    "general_receipt_codomain": "R_x(gamma) in End(E_x)",
+    "nontrivial_receipt": "R_x(gamma) != id_E_x",
+    "reversible_receipt_codomain": "R_x(gamma) in Aut(E_x) when T_gamma is bijective"
+  },
+  "counts": {
+    "classification_failure_count": 0,
+    "nonprimitive_property_count": 9,
+    "primitive_count": 8
+  },
+  "definition_candidate": "A finite folded receipt system consists of finite complete and visible state sets connected by a projection with finite nonempty fibres over the effective visible image, together with an admitted path category and identity-preserving compositional transport T_gamma between the corresponding fibres. For a visibly closed path gamma:x->x, the folded receipt is the induced endomorphism R_x(gamma)=T_gamma of E_x. It is nontrivial when this endomorphism is not the identity.",
+  "depends_on_paper13": [
+    "fre_001_x12_receipt_envelope_torsor",
+    "fre_002_x12_closed_path_envelope_action",
+    "fre_003_x12_receipt_composition_law",
+    "fre_004_x12_binary_receipt_resolution_obstruction",
+    "fre_005_g1800_g900_receipt_envelope_axioms"
+  ],
+  "example_classification": {
+    "G1800_G900_registered_recurrence": {
+      "binary_regular_folded_receipt_system": true,
+      "finite_folded_receipt_system": true,
+      "regular_folded_receipt_system": true,
+      "reversible_folded_receipt_system": true
+    },
+    "X12_orientation_cover": {
+      "binary_regular_folded_receipt_system": true,
+      "finite_folded_receipt_system": true,
+      "regular_folded_receipt_system": true,
+      "reversible_folded_receipt_system": true
+    }
+  },
+  "keeper": "The envelope carries possibilities. Transport carries history. A closed transport leaves the receipt.",
+  "nonprimitive_properties": {
+    "free_receipt_action": {
+      "classification": "regular_subclass",
+      "reason": "Freeness is stronger than the existence of a closed-path receipt.",
+      "required": false
+    },
+    "global_surjectivity": {
+      "classification": "normalization",
+      "reason": "If p is not onto X, replace X by im(p).",
+      "required": false
+    },
+    "order_two_receipt": {
+      "classification": "binary_subclass",
+      "reason": "D^2 = 1 and Delta^2 = 1 belong to the certified binary examples, not the general definition.",
+      "required": false
+    },
+    "receipt_group": {
+      "classification": "regular_subclass",
+      "reason": "General receipt transport need not begin with a globally specified acting group.",
+      "required": false
+    },
+    "receipt_parity": {
+      "classification": "binary_example_consequence",
+      "reason": "Parity resolution follows from order-two receipt composition and is not universal.",
+      "required": false
+    },
+    "recurrence_doubling": {
+      "classification": "binary_example_consequence",
+      "reason": "The 3->6 and 10->20 patterns arise from particular order-two receipt actions.",
+      "required": false
+    },
+    "transitive_receipt_action": {
+      "classification": "regular_subclass",
+      "reason": "Transitivity makes an envelope a torsor but is not needed to define internal retained action.",
+      "required": false
+    },
+    "transport_bijectivity": {
+      "classification": "reversible_subclass",
+      "reason": "Without bijectivity, closed receipts are endomorphisms rather than automorphisms.",
+      "required": false
+    },
+    "two_element_fibres": {
+      "classification": "binary_subclass",
+      "reason": "The general definition should permit larger finite receipt envelopes.",
+      "required": false
+    }
+  },
+  "primitive_data": {
+    "admitted_path_category": {
+      "reason": "Specifies which visible histories are admissible and which histories may compose.",
+      "required": true,
+      "symbol": "P"
+    },
+    "complete_state_set": {
+      "reason": "Provides the more resolved states on which retained distinctions can exist.",
+      "required": true,
+      "symbol": "X_tilde"
+    },
+    "composition_transport_law": {
+      "reason": "Makes registered transport respect path composition.",
+      "required": true,
+      "symbol": "T_(gamma2 o gamma1) = T_gamma2 o T_gamma1"
+    },
+    "finite_nonempty_fibres": {
+      "reason": "Defines the finite receipt envelopes over states in the effective visible image.",
+      "required": true,
+      "symbol": "E_x = p^{-1}(x)"
+    },
+    "identity_transport_law": {
+      "reason": "Makes the stationary path act trivially.",
+      "required": true,
+      "symbol": "T_1x = id_E_x"
+    },
+    "path_transport": {
+      "reason": "Carries the registered consequence of an admitted path between projection fibres.",
+      "required": true,
+      "symbol": "T_gamma : E_x -> E_y"
+    },
+    "projection_map": {
+      "reason": "Defines which complete states are identified at the visible level.",
+      "required": true,
+      "symbol": "p : X_tilde -> X"
+    },
+    "visible_state_set": {
+      "reason": "Provides the projected states relative to which folding is defined.",
+      "required": true,
+      "symbol": "X"
+    }
+  },
+  "status": "paper13_definition_candidate",
+  "taxonomy": {
+    "binary_regular_folded_receipt_system": {
+      "adds": [
+        "receipt group C2",
+        "two-element torsor fibres"
+      ],
+      "examples": [
+        "X12 orientation-cover receipt envelopes",
+        "G1800/G900 Delta-orbit receipt envelopes"
+      ],
+      "extends": "regular_folded_receipt_system"
+    },
+    "finite_folded_receipt_system": {
+      "closed_receipt": "endomorphism of the return envelope",
+      "requires": [
+        "finite projection fibres",
+        "admitted path category",
+        "identity-preserving compositional path transport"
+      ]
+    },
+    "regular_folded_receipt_system": {
+      "adds": [
+        "receipt-group action",
+        "free action",
+        "transitive action on each relevant fibre"
+      ],
+      "envelope": "torsor for the receipt group",
+      "extends": "reversible_folded_receipt_system"
+    },
+    "reversible_folded_receipt_system": {
+      "adds": [
+        "bijective path transport"
+      ],
+      "closed_receipt": "automorphism of the return envelope",
+      "extends": "finite_folded_receipt_system"
+    }
+  },
+  "verdict": "minimal_folded_receipt_envelope_definition_candidate_recorded",
+  "version": 1
+}
