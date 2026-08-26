@@ -1,0 +1,111 @@
+{
+  "answer": "Yes for the tested structural axioms, without identifying D with Delta or the two recurrence systems.",
+  "architecture_mismatch_keys": [],
+  "artifact_id": "fre_005_g1800_g900_receipt_envelope_axioms",
+  "audit_pass": true,
+  "boundary": [
+    "The pair coordinate is only a formal theorem-level model of each Delta orbit.",
+    "No native coordinate system for G1800 is asserted.",
+    "G1800 adjacency is not reconstructed.",
+    "The registered five-frame groupoid is not reconstructed.",
+    "F^10 = Delta and F^20 = 1 are imported from Paper 10.",
+    "D is not identified with Delta.",
+    "The X12 3-step recurrence is not identified with the registered 10-step recurrence.",
+    "The X12 6-step closure is not identified with the registered 20-step closure.",
+    "No scaling law between 3/6 and 10/20 is asserted.",
+    "No identification with K, r1, or Thalean time is made.",
+    "No physical interpretation is made."
+  ],
+  "canonical_input": "Quantum Relativity Paper 10",
+  "canonical_input_claims": [
+    "|G1800| = 1800",
+    "Delta is a central fixed-point-free involution",
+    "G900 = G1800 / <Delta>",
+    "q(Delta x) = q(x)",
+    "F^10 = Delta",
+    "F^20 = 1"
+  ],
+  "checks": {
+    "all_900_fibres_are_C2_torsors": true,
+    "all_900_fibres_are_free_C2_actions": true,
+    "all_900_fibres_are_transitive_C2_actions": true,
+    "delta_has_order_two": true,
+    "delta_is_fixed_point_free": true,
+    "delta_preserves_every_quotient_fibre": true,
+    "double_delta_closes_binary_action": true,
+    "every_fibre_has_size_2": true,
+    "exactly_900_fibres": true,
+    "formal_orbit_model_has_1800_states": true,
+    "identity_null_has_no_nontrivial_internal_receipt": true,
+    "identity_null_is_not_free": true,
+    "quotient_has_900_states": true,
+    "step10_is_nontrivial_internal_action_everywhere": true,
+    "step10_never_returns_completely": true,
+    "step10_receipt_is_representative_independent": true,
+    "step10_returns_projectively_everywhere": true,
+    "step20_returns_completely_everywhere": true,
+    "step20_returns_projectively_everywhere": true,
+    "x12_and_g1800_g900_share_tested_architecture": true
+  },
+  "counts": {
+    "delta_fibre_escape_failure_count": 0,
+    "delta_fixed_point_count": 0,
+    "delta_square_failure_count": 0,
+    "double_delta_failure_count": 0,
+    "fibre_count": 900,
+    "fibre_size_profile": {
+      "2": 900
+    },
+    "formal_orbit_model_state_count": 1800,
+    "free_fibre_count": 900,
+    "null_fixed_point_count": 1800,
+    "null_nontrivial_internal_action_count": 0,
+    "quotient_state_count": 900,
+    "representative_independence_failure_count": 0,
+    "step10_complete_return_count": 0,
+    "step10_nontrivial_internal_action_count": 1800,
+    "step10_projected_return_failure_count": 0,
+    "step20_complete_return_failure_count": 0,
+    "step20_projected_return_failure_count": 0,
+    "torsor_fibre_count": 900,
+    "transitive_fibre_count": 900
+  },
+  "depends_on_paper13": [
+    "fre_001_x12_receipt_envelope_torsor",
+    "fre_002_x12_closed_path_envelope_action",
+    "fre_003_x12_receipt_composition_law",
+    "fre_004_x12_binary_receipt_resolution_obstruction"
+  ],
+  "g1800_g900_architecture": {
+    "double_nontrivial_receipt_closes_binary_action": true,
+    "fibrewise_C2_torsor": true,
+    "finite_projection": true,
+    "free_involution": true,
+    "projected_return_with_nontrivial_receipt": true,
+    "representative_independent_receipt": true,
+    "two_element_fibres": true
+  },
+  "question": "Does the independently established G1800 to G900 registered recurrence instantiate the same abstract receipt-envelope architecture isolated from X12?",
+  "shared_architecture_keys": [
+    "finite_projection",
+    "two_element_fibres",
+    "free_involution",
+    "fibrewise_C2_torsor",
+    "projected_return_with_nontrivial_receipt",
+    "representative_independent_receipt",
+    "double_nontrivial_receipt_closes_binary_action"
+  ],
+  "status": "paper13_theorem_candidate",
+  "theorem_candidate": "Given the canonical G1800 to G900 quotient and registered recurrence imported from Quantum Relativity, every Delta orbit is a two-element C2-torsor receipt envelope. The registered ten-step return closes in G900 while inducing the nonidentity Delta action within the envelope, and the twenty-step return closes completely. This instantiates the same tested receipt-envelope architecture as the X12 orientation cover without identifying their receipt operations or recurrence scales.",
+  "verdict": "g1800_g900_independently_instantiates_folded_receipt_envelope_architecture",
+  "version": 1,
+  "x12_architecture": {
+    "double_nontrivial_receipt_closes_binary_action": true,
+    "fibrewise_C2_torsor": true,
+    "finite_projection": true,
+    "free_involution": true,
+    "projected_return_with_nontrivial_receipt": true,
+    "representative_independent_receipt": true,
+    "two_element_fibres": true
+  }
+}

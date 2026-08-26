@@ -1,0 +1,54 @@
+== FRE-005 G1800/G900 RECEIPT ENVELOPE AXIOMS ==
+canonical_input: Quantum Relativity Paper 10
+formal_orbit_model_state_count: 1800
+quotient_state_count: 900
+fibre_count: 900
+fibre_size_profile: {2: 900}
+delta_square_failure_count: 0
+delta_fixed_point_count: 0
+delta_fibre_escape_failure_count: 0
+free_fibre_count: 900
+transitive_fibre_count: 900
+torsor_fibre_count: 900
+step10_projected_return_failure_count: 0
+step10_complete_return_count: 0
+step10_nontrivial_internal_action_count: 1800
+step20_projected_return_failure_count: 0
+step20_complete_return_failure_count: 0
+representative_independence_failure_count: 0
+double_delta_failure_count: 0
+shared_architecture_key_count: 7
+architecture_mismatch_keys: []
+null_fixed_point_count: 1800
+null_nontrivial_internal_action_count: 0
+-- SHARED ARCHITECTURE --
+SHARED: finite_projection
+SHARED: two_element_fibres
+SHARED: free_involution
+SHARED: fibrewise_C2_torsor
+SHARED: projected_return_with_nontrivial_receipt
+SHARED: representative_independent_receipt
+SHARED: double_nontrivial_receipt_closes_binary_action
+CHECK: formal_orbit_model_has_1800_states: true
+CHECK: quotient_has_900_states: true
+CHECK: exactly_900_fibres: true
+CHECK: every_fibre_has_size_2: true
+CHECK: delta_has_order_two: true
+CHECK: delta_is_fixed_point_free: true
+CHECK: delta_preserves_every_quotient_fibre: true
+CHECK: all_900_fibres_are_free_C2_actions: true
+CHECK: all_900_fibres_are_transitive_C2_actions: true
+CHECK: all_900_fibres_are_C2_torsors: true
+CHECK: step10_returns_projectively_everywhere: true
+CHECK: step10_never_returns_completely: true
+CHECK: step10_is_nontrivial_internal_action_everywhere: true
+CHECK: step20_returns_projectively_everywhere: true
+CHECK: step20_returns_completely_everywhere: true
+CHECK: step10_receipt_is_representative_independent: true
+CHECK: double_delta_closes_binary_action: true
+CHECK: x12_and_g1800_g900_share_tested_architecture: true
+CHECK: identity_null_is_not_free: true
+CHECK: identity_null_has_no_nontrivial_internal_receipt: true
+audit_pass: true
+verdict: g1800_g900_independently_instantiates_folded_receipt_envelope_architecture
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_005_g1800_g900_receipt_envelope_axioms.v1.json
