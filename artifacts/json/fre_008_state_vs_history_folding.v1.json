@@ -1,0 +1,99 @@
+{
+  "artifact_id": "fre_008_state_vs_history_folding",
+  "audit_pass": true,
+  "boundary": [
+    "This is a general Paper 13 theorem audit.",
+    "No new Paper 10 theorem is imported.",
+    "The controlled finite systems are logical witnesses, not new Quantum Relativity constructions.",
+    "Receipt type means isomorphism class of im(R_x), not identity of receipt operations.",
+    "Equal receipt type does not imply equal state spaces.",
+    "Equal receipt type does not imply equal fibre cardinality.",
+    "Equal history group does not imply equal receipt resolution.",
+    "D is not identified with Delta.",
+    "No identification with K, r1, or Thalean time is made.",
+    "No physical interpretation is made."
+  ],
+  "checks": {
+    "C4_faithful_resolution_has_order_4": true,
+    "C4_parity_resolution_has_order_2": true,
+    "receipt_type_A1_is_C2": true,
+    "receipt_type_A2_is_C2": true,
+    "receipt_type_A3_is_C1": true,
+    "receipt_type_D2_is_C4": true,
+    "same_C2_receipt_type_can_act_on_different_envelope_sizes": true,
+    "same_C2_receipt_type_can_occur_over_different_base_cardinalities": true,
+    "same_history_group_can_have_different_receipt_resolution": true,
+    "same_state_folding_can_support_different_history_folding_A1_A2": true,
+    "same_state_folding_can_support_nontrivial_or_trivial_history_folding": true
+  },
+  "depends_on_paper13": [
+    "fre_006_minimal_receipt_envelope_axioms",
+    "fre_007_receipt_representation_kernel_theorem"
+  ],
+  "keeper": "Projection identifies states. The receipt representation identifies histories.",
+  "new_paper10_imports": [],
+  "receipt_types": {
+    "A1": "C2",
+    "A2": "C2",
+    "A3": "C1",
+    "B1": "C2",
+    "B2": "C2",
+    "C1": "C2",
+    "C2": "C2",
+    "D1": "C2",
+    "D2": "C4"
+  },
+  "statements": {
+    "history_folding": "Loops are receipt-equivalent when they have the same image under R_x.",
+    "independence": "State folding does not determine history folding, and receipt type does not determine the underlying state projection.",
+    "receipt_resolution_dependence": "Receipt resolution depends on the representation, not on the history group alone.",
+    "receipt_type": "The receipt type at x is the group-isomorphism class of im(R_x) in the reversible case.",
+    "state_folding": "Complete states are state-equivalent when they have the same image under p."
+  },
+  "status": "paper13_theorem_candidate",
+  "test_A_same_state_different_history": {
+    "A1_history": {
+      "history_order": 2,
+      "image_size": 2,
+      "kernel_size": 1
+    },
+    "A2_history": {
+      "history_order": 4,
+      "image_size": 2,
+      "kernel_size": 2
+    },
+    "A3_history": {
+      "history_order": 4,
+      "image_size": 1,
+      "kernel_size": 4
+    },
+    "state_signature": [
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "test_B_same_receipt_type_different_state": {
+    "B1_base_count": 12,
+    "B1_receipt_type": "C2",
+    "B2_base_count": 900,
+    "B2_receipt_type": "C2"
+  },
+  "test_C_same_receipt_type_different_envelope_size": {
+    "C1_envelope_size": 2,
+    "C1_receipt_type": "C2",
+    "C2_envelope_size": 4,
+    "C2_receipt_type": "C2"
+  },
+  "test_D_same_history_different_resolution": {
+    "D1_receipt_type": "C2",
+    "D1_resolution_order": 2,
+    "D2_receipt_type": "C4",
+    "D2_resolution_order": 4,
+    "history_group": "C4"
+  },
+  "theorem_candidate": "In a reversible folded receipt system, state folding under p and history folding under R_x are distinct quotient operations. Neither determines the other in general. The receipt type at x is the isomorphism class of im(R_x), which classifies the resolved closed-path action without determining the underlying projection, fibre cardinality, or history group.",
+  "verdict": "state_folding_and_history_folding_are_distinct_independent_layers",
+  "version": 1
+}

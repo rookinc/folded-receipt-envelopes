@@ -1,0 +1,37 @@
+== FRE-008 STATE FOLDING VERSUS HISTORY FOLDING ==
+-- TEST A --
+same_state_signature: (2, 2, 2, 2)
+A1_history: {'history_order': 2, 'kernel_size': 1, 'image_size': 2}
+A2_history: {'history_order': 4, 'kernel_size': 2, 'image_size': 2}
+A3_history: {'history_order': 4, 'kernel_size': 4, 'image_size': 1}
+-- TEST B --
+B1_base_count: 12
+B2_base_count: 900
+B1_receipt_type: C2
+B2_receipt_type: C2
+-- TEST C --
+C1_envelope_size: 2
+C2_envelope_size: 4
+C1_receipt_type: C2
+C2_receipt_type: C2
+-- TEST D --
+history_group: C4
+D1_receipt_type: C2
+D2_receipt_type: C4
+D1_resolution_order: 2
+D2_resolution_order: 4
+CHECK: same_state_folding_can_support_different_history_folding_A1_A2: true
+CHECK: same_state_folding_can_support_nontrivial_or_trivial_history_folding: true
+CHECK: same_C2_receipt_type_can_occur_over_different_base_cardinalities: true
+CHECK: same_C2_receipt_type_can_act_on_different_envelope_sizes: true
+CHECK: same_history_group_can_have_different_receipt_resolution: true
+CHECK: C4_parity_resolution_has_order_2: true
+CHECK: C4_faithful_resolution_has_order_4: true
+CHECK: receipt_type_A1_is_C2: true
+CHECK: receipt_type_A2_is_C2: true
+CHECK: receipt_type_A3_is_C1: true
+CHECK: receipt_type_D2_is_C4: true
+audit_pass: true
+verdict: state_folding_and_history_folding_are_distinct_independent_layers
+keeper: Projection identifies states. The receipt representation identifies histories.
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_008_state_vs_history_folding.v1.json
