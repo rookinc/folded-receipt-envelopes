@@ -1,0 +1,31 @@
+== FRE-001 X12 RECEIPT ENVELOPE TORSOR ==
+canonical_input: Quantum Relativity Paper 10
+cover_vertex_count: 24
+base_vertex_count: 12
+envelope_count: 12
+envelope_size_profile: {2: 12}
+deck_square_failure_count: 0
+deck_fixed_point_count: 0
+deck_fibre_escape_failure_count: 0
+free_envelope_count: 12
+transitive_envelope_count: 12
+torsor_envelope_count: 12
+fibre_relabelling_count: 4096
+fibre_relabelling_failure_count: 0
+identity_null_torsor_count: 0
+CHECK: cover_has_24_states: true
+CHECK: base_has_12_states: true
+CHECK: exactly_12_envelopes: true
+CHECK: every_envelope_has_size_2: true
+CHECK: deck_has_order_2: true
+CHECK: deck_is_fixed_point_free: true
+CHECK: deck_preserves_every_envelope: true
+CHECK: all_envelopes_are_free_C2_actions: true
+CHECK: all_envelopes_are_transitive_C2_actions: true
+CHECK: all_envelopes_are_C2_torsors: true
+CHECK: all_4096_fibre_relabellings_tested: true
+CHECK: torsor_action_survives_all_fibre_relabellings: true
+CHECK: identity_action_null_has_no_torsor_envelopes: true
+audit_pass: true
+verdict: x12_receipt_envelopes_are_label_free_C2_torsors
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_001_x12_receipt_envelope_torsor.v1.json

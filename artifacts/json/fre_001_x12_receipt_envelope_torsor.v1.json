@@ -1,0 +1,57 @@
+{
+  "artifact_id": "fre_001_x12_receipt_envelope_torsor",
+  "audit_pass": true,
+  "boundary": [
+    "Paper 10 orientation-cover theorems are imported as canon.",
+    "FRE-001 does not re-prove the provenance of the X12 cover.",
+    "No triangle receipt classification is proved here.",
+    "No identification D = Delta is made.",
+    "No identification D = K is made.",
+    "No identification D = r1 is made.",
+    "No identification with Thalean time is made.",
+    "No physical interpretation is made."
+  ],
+  "canonical_input": "Quantum Relativity Paper 10",
+  "canonical_input_claims": [
+    "X12_tilde = X12 x F2",
+    "D(x,e) = (x,e xor 1)",
+    "D^2 = 1",
+    "D is fixed-point-free"
+  ],
+  "checks": {
+    "all_4096_fibre_relabellings_tested": true,
+    "all_envelopes_are_C2_torsors": true,
+    "all_envelopes_are_free_C2_actions": true,
+    "all_envelopes_are_transitive_C2_actions": true,
+    "base_has_12_states": true,
+    "cover_has_24_states": true,
+    "deck_has_order_2": true,
+    "deck_is_fixed_point_free": true,
+    "deck_preserves_every_envelope": true,
+    "every_envelope_has_size_2": true,
+    "exactly_12_envelopes": true,
+    "identity_action_null_has_no_torsor_envelopes": true,
+    "torsor_action_survives_all_fibre_relabellings": true
+  },
+  "counts": {
+    "base_vertex_count": 12,
+    "cover_vertex_count": 24,
+    "deck_fibre_escape_failure_count": 0,
+    "deck_fixed_point_count": 0,
+    "deck_square_failure_count": 0,
+    "envelope_count": 12,
+    "envelope_size_profile": {
+      "2": 12
+    },
+    "fibre_relabelling_count": 4096,
+    "fibre_relabelling_failure_count": 0,
+    "free_envelope_count": 12,
+    "identity_null_torsor_count": 0,
+    "torsor_envelope_count": 12,
+    "transitive_envelope_count": 12
+  },
+  "new_paper13_claim": "Each fibre of the canonical X12 orientation double cover is intrinsically a C2-torsor under the certified deck action, independent of any preferred sheet origin.",
+  "status": "paper13_theorem_candidate",
+  "verdict": "x12_receipt_envelopes_are_label_free_C2_torsors",
+  "version": 1
+}
