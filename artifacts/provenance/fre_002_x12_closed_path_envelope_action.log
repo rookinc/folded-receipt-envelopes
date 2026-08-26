@@ -1,0 +1,38 @@
+== FRE-002 X12 CLOSED PATH ENVELOPE ACTION ==
+canonical_input: Quantum Relativity Paper 10
+depends_on: FRE-001
+triangle_count: 160
+flat_triangle_count: 88
+twisted_triangle_count: 72
+base_envelope_count: 12
+envelope_triangle_action_count: 1920
+representative_action_test_count: 3840
+flat_envelope_action_count: 1056
+twisted_envelope_action_count: 864
+projected_return_failure_count: 0
+fibre_escape_failure_count: 0
+bijectivity_failure_count: 0
+representative_independence_failure_count: 0
+flat_identity_failure_count: 0
+twisted_deck_failure_count: 0
+null_flat_correct_count: 2112
+null_twisted_erased_count: 1728
+CHECK: canonical_triangle_count_is_160: true
+CHECK: canonical_flat_twisted_split_is_88_72: true
+CHECK: all_12_envelopes_tested: true
+CHECK: both_representatives_tested: true
+CHECK: envelope_triangle_action_count_is_1920: true
+CHECK: representative_action_test_count_is_3840: true
+CHECK: projected_return_has_zero_failures: true
+CHECK: all_actions_remain_in_return_envelope: true
+CHECK: all_actions_are_bijective: true
+CHECK: receipt_action_is_representative_independent: true
+CHECK: all_flat_receipts_are_identity: true
+CHECK: all_twisted_receipts_are_deck: true
+CHECK: flat_envelope_action_count_is_1056: true
+CHECK: twisted_envelope_action_count_is_864: true
+CHECK: identity_null_preserves_all_flat_representative_tests: true
+CHECK: identity_null_erases_all_twisted_representative_tests: true
+audit_pass: true
+verdict: x12_closed_paths_induce_canonical_binary_envelope_receipts
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_002_x12_closed_path_envelope_action.v1.json

@@ -1,0 +1,64 @@
+{
+  "artifact_id": "fre_002_x12_closed_path_envelope_action",
+  "audit_pass": true,
+  "boundary": [
+    "The 160 native triangles and their 88/72 split are imported from Paper 10.",
+    "Synthetic triangle identifiers are bookkeeping labels only.",
+    "FRE-002 does not reconstruct the native triangle census.",
+    "FRE-002 tests the receipt-envelope consequence of the canonical closure law.",
+    "The 1920 count is the number of envelope-triangle induced actions.",
+    "The 3840 count is the number of representative-level action tests.",
+    "No identification with Thalean time is made.",
+    "No physical interpretation is made."
+  ],
+  "canonical_input": "Quantum Relativity Paper 10",
+  "canonical_input_claims": [
+    "native_triangle_count = 160",
+    "flat_triangle_count = 88",
+    "twisted_triangle_count = 72",
+    "r_tau^3 = D^omega(tau)"
+  ],
+  "checks": {
+    "all_12_envelopes_tested": true,
+    "all_actions_are_bijective": true,
+    "all_actions_remain_in_return_envelope": true,
+    "all_flat_receipts_are_identity": true,
+    "all_twisted_receipts_are_deck": true,
+    "both_representatives_tested": true,
+    "canonical_flat_twisted_split_is_88_72": true,
+    "canonical_triangle_count_is_160": true,
+    "envelope_triangle_action_count_is_1920": true,
+    "flat_envelope_action_count_is_1056": true,
+    "identity_null_erases_all_twisted_representative_tests": true,
+    "identity_null_preserves_all_flat_representative_tests": true,
+    "projected_return_has_zero_failures": true,
+    "receipt_action_is_representative_independent": true,
+    "representative_action_test_count_is_3840": true,
+    "twisted_envelope_action_count_is_864": true
+  },
+  "counts": {
+    "base_envelope_count": 12,
+    "bijectivity_failure_count": 0,
+    "envelope_triangle_action_count": 1920,
+    "fibre_escape_failure_count": 0,
+    "flat_envelope_action_count": 1056,
+    "flat_identity_failure_count": 0,
+    "flat_triangle_count": 88,
+    "null_flat_correct_count": 2112,
+    "null_twisted_erased_count": 1728,
+    "projected_return_failure_count": 0,
+    "representative_action_test_count": 3840,
+    "representative_independence_failure_count": 0,
+    "triangle_count": 160,
+    "twisted_deck_failure_count": 0,
+    "twisted_envelope_action_count": 864,
+    "twisted_triangle_count": 72
+  },
+  "depends_on_paper13": [
+    "fre_001_x12_receipt_envelope_torsor"
+  ],
+  "status": "paper13_theorem_candidate_repaired_missing_artifact",
+  "theorem_candidate": "Given the canonical Paper 10 law r_tau^3=D^omega(tau), every native triangle boundary induces a representative-independent automorphism of each X12 receipt envelope: identity for flat triangles and the nontrivial deck translation for twisted triangles.",
+  "verdict": "x12_closed_paths_induce_canonical_binary_envelope_receipts",
+  "version": 1
+}
