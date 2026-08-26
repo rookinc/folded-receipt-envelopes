@@ -1,0 +1,32 @@
+== FRE-009 RECEIPT TYPE TRANSPORT THEOREM ==
+base_count: 3
+receipt_transport_test_count: 54
+receipt_conjugation_failure_count: 0
+receipt_roundtrip_failure_count: 0
+image_conjugacy_failure_count: 0
+image_orders: {'A': 6, 'B': 6, 'C': 6}
+receipt_type_labels: {'A': 'S3', 'B': 'S3', 'C': 'S3'}
+history_group_order: 12
+kernel_orders: {'A': 2, 'B': 2, 'C': 2}
+kernel_transport_test_count: 18
+kernel_transport_failure_count: 0
+resolution_orders: {'A': 6, 'B': 6, 'C': 6}
+disconnected_component_receipt_type: C2
+CHECK: three_base_connected_component_tested: true
+CHECK: transport_identity_law_holds: true
+CHECK: transport_inverse_law_holds: true
+CHECK: transport_composition_law_holds: true
+CHECK: all_receipts_transport_by_conjugation: true
+CHECK: receipt_transport_roundtrip_recovers_original: true
+CHECK: receipt_images_are_conjugate_between_all_base_pairs: true
+CHECK: receipt_type_is_constant_on_connected_component: true
+CHECK: all_receipt_images_have_order_6: true
+CHECK: all_kernels_have_order_2: true
+CHECK: kernel_elements_remain_receipt_invisible_under_transport: true
+CHECK: resolution_order_matches_receipt_image_order: true
+CHECK: receipt_resolution_type_is_constant_on_component: true
+CHECK: disconnected_components_need_not_share_receipt_type: true
+audit_pass: true
+verdict: receipt_type_and_resolution_are_connected_component_invariants
+keeper: Receipt type belongs to the transport component, not to the arbitrary choice of base state.
+json: /data/data/com.termux/files/home/dev/cori/research/thalean_mechanics/papers/13-folded-receipt-envelopes/artifacts/json/fre_009_receipt_type_transport_theorem.v1.json

@@ -1,0 +1,74 @@
+{
+  "artifact_id": "fre_009_receipt_type_transport_theorem",
+  "audit_pass": true,
+  "boundary": [
+    "This is a general Paper 13 theorem audit.",
+    "No new Paper 10 theorem is imported.",
+    "The S3 x C2 model is a logical witness, not a new Quantum Relativity construction.",
+    "Connected-component invariance does not imply global invariance across disconnected components.",
+    "Conjugate receipt images need not be equal as concrete permutation subsets.",
+    "Receipt type records group-isomorphism class, not identity of receipt operations.",
+    "No identification between D and Delta is made.",
+    "No identification with K, r1, or Thalean time is made.",
+    "No physical interpretation is made."
+  ],
+  "checks": {
+    "all_kernels_have_order_2": true,
+    "all_receipt_images_have_order_6": true,
+    "all_receipts_transport_by_conjugation": true,
+    "disconnected_components_need_not_share_receipt_type": true,
+    "kernel_elements_remain_receipt_invisible_under_transport": true,
+    "receipt_images_are_conjugate_between_all_base_pairs": true,
+    "receipt_resolution_type_is_constant_on_component": true,
+    "receipt_transport_roundtrip_recovers_original": true,
+    "receipt_type_is_constant_on_connected_component": true,
+    "resolution_order_matches_receipt_image_order": true,
+    "three_base_connected_component_tested": true,
+    "transport_composition_law_holds": true,
+    "transport_identity_law_holds": true,
+    "transport_inverse_law_holds": true
+  },
+  "composition_convention": "compose_perm(p,q) means p after q. For transport T_xy:E_x->E_y, receipts transport as T_xy o R_x(gamma) o T_xy^{-1}.",
+  "counts": {
+    "base_count": 3,
+    "history_group_order": 12,
+    "image_conjugacy_failure_count": 0,
+    "kernel_transport_failure_count": 0,
+    "kernel_transport_test_count": 18,
+    "receipt_conjugation_failure_count": 0,
+    "receipt_roundtrip_failure_count": 0,
+    "receipt_transport_test_count": 54
+  },
+  "depends_on_paper13": [
+    "fre_006_minimal_receipt_envelope_axioms",
+    "fre_007_receipt_representation_kernel_theorem",
+    "fre_008_state_vs_history_folding"
+  ],
+  "image_orders": {
+    "A": 6,
+    "B": 6,
+    "C": 6
+  },
+  "keeper": "Receipt type belongs to the transport component, not to the arbitrary choice of base state.",
+  "kernel_orders": {
+    "A": 2,
+    "B": 2,
+    "C": 2
+  },
+  "new_paper10_imports": [],
+  "receipt_type_labels": {
+    "A": "S3",
+    "B": "S3",
+    "C": "S3"
+  },
+  "resolution_orders": {
+    "A": 6,
+    "B": 6,
+    "C": 6
+  },
+  "status": "paper13_theorem_candidate",
+  "system_receipt_type_definition": "For a connected reversible folded receipt system, Type_R(system) is defined as Type_R(x) for any base state x; FRE-009 shows this is well-defined up to group isomorphism.",
+  "theorem_candidate": "In a reversible folded receipt system, admitted transport T_alpha:E_x->E_y conjugates the receipt representation at x to the receipt representation at y. Consequently receipt images are isomorphic, receipt kernels are transported compatibly, and receipt type and receipt resolution are invariants of each connected component of the admitted path groupoid.",
+  "verdict": "receipt_type_and_resolution_are_connected_component_invariants",
+  "version": 1
+}
