@@ -1,21 +1,409 @@
 \section{Introduction}
+\label{sec:introduction}
 
-Given the established finite mechanics of \emph{Quantum Relativity},
-we ask what mathematical structure is carried by information retained
-under finite projection.
+Given the established finite mechanics of Quantum Relativity, we ask
+what mathematical structure is carried by information retained under
+finite projection.
+
+The question arises whenever a projected state returns while a more
+resolved registered state does not. At the visible level, the history
+has closed. At the complete level, a distinction remains. That
+distinction is neither part of the returned visible endpoint nor
+information external to the finite construction.
+
+Where, then, does its mathematical consequence live?
+
+The answer developed in this paper is that it lives as an action on
+the fibre of the projection.
+
+This leads to the notion of a \emph{folded receipt envelope}.
 
 \subsection{From registered history to its carrier}
 
+Quantum Relativity develops finite mechanics in which projected state
+and registered history are deliberately separated. A declared
+projection may identify complete states that remain distinct in the
+more resolved construction.
+
+The earlier theory establishes several examples of this phenomenon.
+The present paper does not reopen their derivations. Instead, it asks
+for the common structure behind them.
+
+Suppose
+\[
+p:\widetilde X\longrightarrow X
+\]
+is a finite projection.
+
+For a visible state
+\[
+x\in X,
+\]
+the fibre
+\[
+\mathcal E_x=p^{-1}(x)
+\]
+contains the complete states identified by the projection.
+
+The fibre alone, however, does not tell us what a history has done.
+
+For that we require transport.
+
+If an admitted path
+\[
+\gamma:x\longrightarrow y
+\]
+induces a map
+\[
+T_\gamma:\mathcal E_x\longrightarrow\mathcal E_y,
+\]
+then a visibly closed path
+\[
+\gamma:x\longrightarrow x
+\]
+induces an internal action
+\[
+R_x(\gamma)
+=
+T_\gamma
+:
+\mathcal E_x\longrightarrow\mathcal E_x.
+\]
+
+This internal action is the folded receipt.
+
+The fibre is its envelope.
+
 \subsection{Projection and retained distinction}
+
+Projection is often described only in terms of loss.
+
+That description is incomplete for the finite systems considered
+here.
+
+A projection can erase a distinction from the visible state while the
+more resolved construction retains a consequence of the history that
+produced it.
+
+The basic phenomenon is therefore
+\[
+\boxed{
+\text{visible return}
+\quad\not\Rightarrow\quad
+\text{trivial internal return}.
+}
+\]
+
+A closed projected path may act nontrivially inside the fibre over its
+returned endpoint.
+
+This gives a precise location to retained finite information.
+
+It is not necessary to append an external memory variable to the
+visible state. The retained distinction can already be encoded by the
+action of registered transport on the states that the projection has
+identified.
+
+The resulting structure is relative to the declared projection.
+Changing the projection can change the fibres, the distinctions they
+carry, and the history resolution available through their internal
+actions.
 
 \subsection{Why folded}
 
+The word \emph{folded} refers to the effect of projection.
+
+If
+\[
+\widetilde x_1,\widetilde x_2\in\widetilde X
+\]
+satisfy
+\[
+p(\widetilde x_1)
+=
+p(\widetilde x_2)
+=
+x,
+\]
+then the visible state \(x\) no longer distinguishes them.
+
+Their difference has been folded into
+\[
+\mathcal E_x.
+\]
+
+A visibly closed path may move one complete representative to another
+inside this same fibre.
+
+The distinction has disappeared from the projected endpoint without
+disappearing from the complete finite system.
+
+Thus folding is not annihilation.
+
+It is identification under a specified map.
+
 \subsection{Why receipt}
+
+The word \emph{receipt} refers to the action left by history.
+
+For a visibly closed admitted path,
+\[
+R_x(\gamma)
+=
+T_\gamma
+\]
+records what that history does within the return envelope.
+
+In a reversible system,
+\[
+R_x(\gamma)
+\in
+\operatorname{Aut}(\mathcal E_x).
+\]
+
+The receipt therefore does not mean a textual record, an external
+ledger, or a second copy of the complete history.
+
+It is an induced finite action.
+
+Two distinct histories may leave the same receipt. When they do, the
+envelope cannot distinguish them at its available resolution.
+
+This observation leads to the receipt kernel
+\[
+K_x=\ker R_x
+\]
+and to the quotient
+\[
+\mathcal P(x,x)/K_x
+\cong
+\operatorname{im}R_x.
+\]
+
+The envelope remembers a history class, not necessarily the complete
+history.
 
 \subsection{Why envelope}
 
+The word \emph{envelope} distinguishes the carrier from the action it
+carries.
+
+The fibre
+\[
+\mathcal E_x
+\]
+is not itself a receipt.
+
+It is the finite set of complete alternatives lying over the same
+visible state.
+
+The receipt is the internal action induced on that set.
+
+This distinction prevents three objects from being conflated:
+\[
+\boxed{
+\begin{aligned}
+\text{visible state}
+&:\quad x,
+\\
+\text{receipt envelope}
+&:\quad \mathcal E_x=p^{-1}(x),
+\\
+\text{folded receipt}
+&:\quad R_x(\gamma).
+\end{aligned}
+}
+\]
+
+The first records where the projection has returned.
+
+The second records which complete states the projection identifies.
+
+The third records what the closed history has done among those
+complete alternatives.
+
 \subsection{Main results}
+
+The paper develops this structure in several stages.
+
+First, the canonical twelve-section orientation cover supplies an
+exact binary realization. Its fibres are two-element \(C_2\)-torsors.
+For a native triangle \(\tau\), the certified binary holonomy
+\[
+\omega(\tau)\in\mathbb F_2
+\]
+is recovered exactly as the identity or nonidentity internal action
+left on the return envelope:
+\[
+R_x(\partial\tau)
+=
+D^{\omega(\tau)}|_{\mathcal E_x}.
+\]
+
+Thus the familiar distinction between flat and twisted triangle
+closure becomes a receipt-envelope distinction.
+
+Second, the paper develops the general algebra of reversible folded
+receipts. At each base state,
+\[
+R_x:
+\mathcal P(x,x)
+\longrightarrow
+\operatorname{Aut}(\mathcal E_x)
+\]
+is a group homomorphism.
+
+Its kernel
+\[
+K_x
+=
+\ker R_x
+\]
+contains the closed histories invisible at envelope resolution, and
+the First Isomorphism Theorem gives
+\[
+\mathcal P(x,x)/K_x
+\cong
+\operatorname{im}R_x.
+\]
+
+This quotient is called the receipt resolution.
+
+Third, the paper separates two distinct forgetful operations:
+\[
+\widetilde X/\!\sim_p
+\cong
+X
+\]
+for state folding, and
+\[
+\mathcal P(x,x)/K_x
+\cong
+\operatorname{im}R_x
+\]
+for history folding.
+
+Projection identifies states.
+
+The receipt representation identifies histories.
+
+Neither quotient determines the other in general.
+
+Fourth, transport between envelopes conjugates their receipt images.
+Consequently the group-isomorphism class
+\[
+\operatorname{Type}_R(C)
+=
+[\operatorname{im}R_x]_{\cong}
+\]
+is an invariant of a connected reversible transport component.
+
+Fifth, the independently established
+\[
+G_{1800}\longrightarrow G_{900}
+\]
+registered recurrence provides a second canonical binary realization.
+Its \(900\) quotient fibres are \(C_2\)-torsors under the central
+fixed-point-free involution \(\Delta\), and
+\[
+F^{10}=\Delta,
+\qquad
+F^{20}=1
+\]
+produces projected return before complete return.
+
+The twelve-section and \(G_{1800}/G_{900}\) constructions therefore
+share the tested binary receipt-envelope architecture without
+identifying their distinct receipt operations, state spaces, or
+recurrence scales.
 
 \subsection{Scope and boundaries}
 
+The framework is finite and mathematical.
+
+No continuum limit is taken.
+
+No metric geometry is derived.
+
+No physical observable is assigned to receipt type or receipt
+resolution.
+
+The general finite examples used to test representation, kernel,
+resolution, and transport statements are logical witnesses for the
+abstract theory. They are not asserted to be additional native
+subsystems of Quantum Relativity.
+
+The two canonical realizations remain distinct.
+
+In particular,
+\[
+D
+\]
+is not identified with
+\[
+\Delta,
+\]
+and the recurrence
+\[
+3\longrightarrow6
+\]
+is not identified with
+\[
+10\longrightarrow20.
+\]
+
+Finally, the paper does not identify folded receipts with Thalean time.
+
+Thalean time is defined as an integer winding on the certified
+registered-history domain
+\[
+H_{\mathrm{reg}},
+\]
+whereas the receipt representations considered here are defined on
+their own admitted loop domains.
+
+No canonical common history domain has yet been established.
+
+Accordingly, this paper does not assert
+\[
+R(\gamma)
+=
+\tau_T(\gamma)\bmod2
+\]
+or any factorization between receipt resolution and Thalean time.
+
 \subsection{Organization}
+
+Section~2 states the canonical input imported from Quantum Relativity.
+
+Sections~3--6 define folded receipt envelopes and develop the exact
+twelve-section realization.
+
+Sections~7--10 develop the general receipt representation, kernel,
+resolution, state/history folding distinction, and transport
+invariants.
+
+Section~11 returns to the canonical
+\[
+G_{1800}\longrightarrow G_{900}
+\]
+registered recurrence and establishes its shared binary
+receipt-envelope architecture.
+
+Section~12 records the precise compatibility frontier between folded
+receipts and Thalean time.
+
+Sections~13 and~14 discuss the resulting interpretation and summarize
+the conclusions.
+
+The central structural claim can be stated compactly:
+\[
+\boxed{
+\text{projection folds states;}
+\quad
+\text{receipt representations fold histories.}
+}
+\]
+
+The receipt envelope is the finite carrier through which those two
+levels meet.
